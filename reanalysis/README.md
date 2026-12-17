@@ -47,11 +47,12 @@ Run each script from the repository root, for example `python reanalysis/an/orth
 | 6 | `sim_real.py` | simulation on the real trees and refits from three starts (Tables S30D, S30E) |
 | 7 | `refit_best.py`, `s30_tables.py` | refit of *L. delbrueckii* uvrA, the one local optimum; Tables S30A, S30B |
 | 8 | `panel_uniprot.py`, `partial_loci.py` | panel screen with reviewed queries and locus check of partial hits (Table S31) |
-| 9 | `core.py`, `bg_dnds.py`, `bg_compare.py`, `bg_tables.py` | background core genes (Table S33) |
-| 10 | `phi.py`, `phi_run.py bg`, `phi_sim.py` | PHI recombination test (Table S34) |
-| 11 | `subsp.py` | ω within the subsp. *lactis* group (Table S35) |
-| 12 | `decay.py`, `extra_tables.py` | truncation of conserved genes (Tables S35, S36) |
-| 13 | `fig_robust.py figures` | Figure 6 |
+| 9 | `gsh_correction.py` | corrected panel tables (see below) |
+| 10 | `core.py`, `bg_dnds.py`, `bg_compare.py`, `bg_tables.py` | background core genes (Table S33) |
+| 11 | `phi.py`, `phi_run.py bg`, `phi_sim.py` | PHI recombination test (Table S34) |
+| 12 | `subsp.py` | ω within the subsp. *lactis* group (Table S35) |
+| 13 | `decay.py`, `extra_tables.py` | truncation of conserved genes (Tables S35, S36) |
+| 14 | `fig_robust.py figures` | Figure 6 |
 
 Requirements: Python 3.9 or later, pyrodigal 3.7.1, pyhmmer 0.12.3,
 pyfamsa 0.7.0, Biopython 1.85, NumPy 2.0.2, SciPy 1.13.1, pandas and
@@ -86,7 +87,14 @@ it was missed. The reviewed-reference screen found it in all 31 *L. plantarum*
 genomes (99.3% identity to UniProt Q88UW5 in ZPZ). The tables in
 `corrected_panel_tables/` replace the corresponding notebook outputs for this
 target; ZPZ now carries 11 of 13 targets instead of 10. All other calls are
-unchanged.
+unchanged. The tables are produced from the notebook output by
+
+```
+python reanalysis/an/gsh_correction.py paper1_results/paper1_publication_final reanalysis/corrected_panel_tables
+```
+
+which scores GshAB from the reviewed query (at least 25% identity over 65% of
+its length) and recomputes the summary tables from the corrected calls.
 
 Two further notes on the panel tables. The Nox target is called from NADH oxidase
 annotations and does not separate water-forming from peroxide-forming enzymes; the

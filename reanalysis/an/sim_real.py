@@ -4,8 +4,9 @@ For every species and DNA-repair gene the M0 fit to the real alignment supplies 
 alignments of the same length are simulated on that tree with one omega for all branches, and each is analysed exactly
 as the real data (neighbour-joining tree from the simulated sequences, M0 and the two-ratio model). This measures bias
 on the short Lpb. plantarum branches and the false-positive rate of the terminal/internal likelihood-ratio test.
-The real alignment is also refitted from three different starting points to check convergence."""
-import sys, json, pathlib, numpy as np, pandas as pd, concurrent.futures as cf, warnings
+The real alignment is also refitted from three different starting points to check convergence; the simulations use
+the M0 fit (tree, kappa, omega) with the highest likelihood among these starts."""
+import sys, copy, json, pathlib, numpy as np, pandas as pd, concurrent.futures as cf, warnings
 S = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(S / 'an'))
 from codon import Model, fit2, simulate
@@ -20,7 +21,8 @@ def job(a):
     for i, (k0, w0, sd) in enumerate(STARTS):
         m = Model(ca); m.t = m.t * np.exp(rng.normal(0, sd, len(m.t))) if sd else m.t
         m.fit(kappa=k0, omega=w0)
-        if best is None: best = m
+        if best is None or m.ll > best.ll:      # independent copy of the best M0 fit; fit2 below changes m.t
+            best = copy.deepcopy(m)
         r2 = fit2(m)
         conv.append(dict(species=sp, gene=gene, start=i + 1, start_kappa=k0, start_omega=w0, branch_perturbation_sd=sd,
                          lnL_M0=m.ll, omega_M0=m.omega, lnL_2ratio=r2['lnL2'], omega_internal=r2['omega_internal'], omega_terminal=r2['omega_terminal']))
