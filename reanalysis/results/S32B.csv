@@ -1,0 +1,34 @@
+species,genome,protein,is_lipoprotein,best_SwissProt_hit,description,bit_score
+L. delbrueckii,ATCC 11842,GCF_000056065.1|NC_008054.1|569344-570975|-1,False,sp|P75835|YCAM_ECOLI,Inner membrane transporter YcaM,354.2
+L. delbrueckii,ATCC 11842,GCF_000056065.1|NC_008054.1|571235-571762|1,False,sp|Q1WU33|MSRA_LIGS1,Peptide methionine sulfoxide reductase MsrA,288.7
+L. delbrueckii,ATCC 11842,GCF_000056065.1|NC_008054.1|571811-572626|1,False,sp|P39407|YJJU_ECOLI,Uncharacterized protein YjjU,56.3
+L. delbrueckii,ATCC 11842,GCF_000056065.1|NC_008054.1|572712-573593|-1,True,sp|Q9KFG3|MNTA_HALH5,Manganese-binding lipoprotein MntA,82.8
+L. delbrueckii,ATCC 11842,GCF_000056065.1|NC_008054.1|573702-574229|1,False,sp|A1URZ6|CCME_BARBK,Cytochrome c-type biogenesis protein CcmE,14.1
+L. delbrueckii,ATCC 11842,GCF_000056065.1|NC_008054.1|574306-575037|1,False,sp|Q04BD3|Y609_LACDB,Probable transcriptional regulatory protein LBUL_0609,528.7
+L. delbrueckii,ATCC 11842,GCF_000056065.1|NC_008054.1|575196-576167|1,False,sp|Q8DN86|COMGA_STRR6,Competence protein ComGA,204.4
+L. delbrueckii,ATCC 11842,GCF_000056065.1|NC_008054.1|576139-576306|1,False,sp|Q98N33|RPOA_RHILO,DNA-directed RNA polymerase subunit alpha,15.6
+L. delbrueckii,IAHAHI,IAHAHI|VRTP01000001.1|294070-295701|-1,False,sp|P75835|YCAM_ECOLI,Inner membrane transporter YcaM,355.7
+L. delbrueckii,IAHAHI,IAHAHI|VRTP01000001.1|295961-296488|1,False,sp|Q1WU33|MSRA_LIGS1,Peptide methionine sulfoxide reductase MsrA,285.8
+L. delbrueckii,IAHAHI,IAHAHI|VRTP01000001.1|296537-297352|1,False,sp|P39407|YJJU_ECOLI,Uncharacterized protein YjjU,57.2
+L. delbrueckii,IAHAHI,IAHAHI|VRTP01000001.1|297438-298319|-1,True,sp|Q9KFG3|MNTA_HALH5,Manganese-binding lipoprotein MntA,81.9
+L. delbrueckii,IAHAHI,IAHAHI|VRTP01000001.1|298428-298955|1,False,sp|A1URZ6|CCME_BARBK,Cytochrome c-type biogenesis protein CcmE,13.6
+L. delbrueckii,IAHAHI,IAHAHI|VRTP01000001.1|299032-299763|1,False,sp|Q04BD3|Y609_LACDB,Probable transcriptional regulatory protein LBUL_0609,528.7
+L. delbrueckii,IAHAHI,IAHAHI|VRTP01000001.1|299923-300894|1,False,sp|Q8DN86|COMGA_STRR6,Competence protein ComGA,204.4
+L. delbrueckii,IAHAHI,IAHAHI|VRTP01000001.1|300866-301864|1,False,sp|P25954|COMGB_BACSU,ComG operon protein 2,66.9
+L. rhamnosus,Vahe,Vahe|VRTQ01000004.1|86805-87770|-1,False,sp|Q4LAB0|MCO_STAHJ,Multicopper oxidase mco,174.8
+L. rhamnosus,Vahe,Vahe|VRTQ01000004.1|87767-88336|-1,False,sp|Q8ZBK0|CUEO_YERPE,Multicopper oxidase CueO,69.1
+L. rhamnosus,Vahe,Vahe|VRTQ01000004.1|88443-88631|1,False,sp|Q8VQ71|COMGC_BACLD,ComG operon protein 3 homolog,13.3
+L. rhamnosus,Vahe,Vahe|VRTQ01000004.1|88747-88863|1,False,sp|Q2XVR4|SC4AB_TETNG,Sodium channel protein type 4 subunit alpha B,11.4
+L. rhamnosus,Vahe,Vahe|VRTQ01000004.1|89008-89388|1,False,sp|Q57891|Y449_METJA,Uncharacterized transporter MJ0449,35.8
+L. rhamnosus,Vahe,Vahe|VRTQ01000004.1|89508-89840|1,False,sp|P30340|SMTB_SYNE7,Transcriptional repressor SmtB,60.2
+L. rhamnosus,Vahe,Vahe|VRTQ01000004.1|89931-90872|-1,True,sp|P31305|MTSA_STRPA,Metal ABC transporter substrate-binding lipoprotein FimA,346.7
+L. rhamnosus,Vahe,Vahe|VRTQ01000004.1|90869-91762|-1,False,sp|Q8Y652|MNTC_LISMO,Manganese transport system membrane protein MntC,342.5
+L. rhamnosus,Vahe,Vahe|VRTQ01000004.1|91759-92502|-1,False,sp|Q92AF9|MNTB_LISIN,Manganese transport system ATP-binding protein MntB,269.0
+L. rhamnosus,Vahe,Vahe|VRTQ01000004.1|92842-93111|-1,False,sp|Q035G1|RS14_LACP3,Small ribosomal subunit protein uS14A,180.2
+L. plantarum,ZPZ,ZPZ|VRTR01000008.1|65388-66806|-1,False,sp|O34726|YFLS_BACSU,Putative malate transporter YflS,506.3
+L. plantarum,ZPZ,ZPZ|VRTR01000008.1|66838-67767|-1,False,sp|P59390|LDH2_LACPL,L-lactate dehydrogenase 2,657.2
+L. plantarum,ZPZ,ZPZ|VRTR01000008.1|68164-68475|1,False,sp|A6U8Q3|GCSP_SINMW,Glycine dehydrogenase (decarboxylating),17.7
+L. plantarum,ZPZ,ZPZ|VRTR01000008.1|68587-69528|-1,True,sp|P0A4G2|MTSA_STRPN,Manganese ABC transporter substrate-binding lipoprotein PsaA,345.1
+L. plantarum,ZPZ,ZPZ|VRTR01000008.1|69525-70400|-1,False,sp|Q92AG0|MNTC_LISIN,Manganese transport system membrane protein MntC,334.7
+L. plantarum,ZPZ,ZPZ|VRTR01000008.1|70397-71134|-1,False,sp|Q92AF9|MNTB_LISIN,Manganese transport system ATP-binding protein MntB,264.6
+L. plantarum,ZPZ,ZPZ|VRTR01000008.1|71467-72309|-1,False,sp|Q88XT4|CITG_LACPL,Probable 2-(5''-triphosphoribosyl)-3'-dephosphocoenzyme-A synthase,617.7

@@ -1,0 +1,1255 @@
+species,core_id,length,n_informative,k,phi,phi_perm_mean,p,recombination_signal
+L. delbrueckii,core0002,231,4,2.0,0.0,0.0,1.0,no
+L. plantarum,core0002,231,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0002,210,2,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0004,1959,45,2.0,0.0345,0.0742,0.0619,no
+L. plantarum,core0004,1944,72,4.0,0.0036,0.0097,0.2008,no
+L. rhamnosus,core0004,1959,92,5.0,0.1146,0.1623,0.001,p < 0.05
+L. delbrueckii,core0006,291,4,1.0,0.0,0.0,1.0,no
+L. plantarum,core0006,297,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0006,294,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0008,234,6,3.0,0.0,0.0,1.0,no
+L. plantarum,core0008,234,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0008,234,2,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0009,2019,45,2.0,0.0575,0.1451,0.003,p < 0.05
+L. plantarum,core0009,2010,10,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0009,2004,70,3.0,0.1324,0.1426,0.3646,no
+L. delbrueckii,core0010,453,13,3.0,0.0,0.0259,0.3047,no
+L. plantarum,core0010,450,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0010,453,19,4.0,0.0455,0.0344,0.8611,no
+L. delbrueckii,core0013,765,27,4.0,0.0102,0.0364,0.0879,no
+L. plantarum,core0013,753,12,2.0,0.0,0.0298,0.4436,no
+L. rhamnosus,core0013,759,27,4.0,0.1735,0.163,0.7133,no
+L. delbrueckii,core0016,555,16,3.0,0.0,0.066,0.034,p < 0.05
+L. plantarum,core0016,558,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0016,546,16,3.0,0.0714,0.1665,0.023,p < 0.05
+L. delbrueckii,core0022,711,24,3.0,0.0455,0.1391,0.004,p < 0.05
+L. plantarum,core0022,681,11,2.0,0.0,0.0,1.0,no
+L. rhamnosus,core0022,681,26,4.0,0.1064,0.1206,0.3506,no
+L. delbrueckii,core0023,825,17,2.0,0.0,0.0664,0.0639,no
+L. plantarum,core0023,762,13,2.0,0.0,0.0,1.0,no
+L. rhamnosus,core0023,759,20,3.0,0.037,0.0793,0.1169,no
+L. delbrueckii,core0024,855,21,2.0,0.1282,0.1751,0.2647,no
+L. plantarum,core0024,858,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0024,858,25,3.0,0.029,0.0762,0.043,p < 0.05
+L. delbrueckii,core0025,999,12,1.0,0.3636,0.3333,0.7772,no
+L. plantarum,core0025,996,7,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0025,999,43,4.0,0.1852,0.2674,0.003,p < 0.05
+L. delbrueckii,core0032,726,18,2.0,0.1818,0.1738,0.6913,no
+L. plantarum,core0032,705,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0032,711,12,2.0,0.1429,0.1018,0.9251,no
+L. delbrueckii,core0033,1893,34,2.0,0.0923,0.1251,0.2318,no
+L. plantarum,core0033,1872,58,3.0,0.0119,0.0162,0.4795,no
+L. rhamnosus,core0033,1908,82,4.0,0.0472,0.0916,0.001,p < 0.05
+L. delbrueckii,core0034,1572,38,2.0,0.0411,0.0237,0.9321,no
+L. plantarum,core0034,1323,25,2.0,0.0426,0.0296,0.8941,no
+L. rhamnosus,core0034,1401,54,4.0,0.1214,0.1886,0.002,p < 0.05
+L. delbrueckii,core0035,798,18,2.0,0.0606,0.0665,0.6204,no
+L. plantarum,core0035,852,41,5.0,0.0,0.0,1.0,no
+L. rhamnosus,core0035,795,16,2.0,0.0345,0.2338,0.002,p < 0.05
+L. delbrueckii,core0036,795,10,1.0,0.0,0.0934,0.3107,no
+L. plantarum,core0036,813,20,2.0,0.027,0.0219,0.8312,no
+L. rhamnosus,core0036,807,25,3.0,0.058,0.0602,0.6124,no
+L. delbrueckii,core0037,1281,58,5.0,0.0436,0.0348,0.9091,no
+L. plantarum,core0037,1260,9,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0037,1332,53,4.0,0.0347,0.0892,0.002,p < 0.05
+L. delbrueckii,core0038,477,27,6.0,0.0567,0.0967,0.02,p < 0.05
+L. plantarum,core0038,477,9,2.0,0.0,0.0836,0.1728,no
+L. rhamnosus,core0038,477,37,8.0,0.05,0.0734,0.048,p < 0.05
+L. delbrueckii,core0039,666,21,3.0,0.2456,0.2452,0.5864,no
+L. plantarum,core0039,657,16,2.0,0.0345,0.1496,0.034,p < 0.05
+L. rhamnosus,core0039,645,30,5.0,0.0519,0.093,0.014,p < 0.05
+L. delbrueckii,core0042,552,6,1.0,0.0,0.1314,0.4126,no
+L. plantarum,core0042,558,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0042,609,26,4.0,0.117,0.1022,0.7882,no
+L. delbrueckii,core0043,1155,24,2.0,0.1111,0.1539,0.2418,no
+L. plantarum,core0043,1104,15,1.0,0.0,0.1603,0.026,p < 0.05
+L. rhamnosus,core0043,1098,50,5.0,0.0723,0.1189,0.002,p < 0.05
+L. delbrueckii,core0046,696,20,3.0,0.037,0.0372,0.7013,no
+L. plantarum,core0046,702,9,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0046,690,20,3.0,0.1296,0.0849,0.964,no
+L. delbrueckii,core0047,1461,58,4.0,0.0225,0.0309,0.2727,no
+L. plantarum,core0047,1446,27,2.0,0.0196,0.1031,0.004,p < 0.05
+L. rhamnosus,core0047,1467,62,4.0,0.0924,0.1406,0.003,p < 0.05
+L. delbrueckii,core0048,765,31,4.0,0.0439,0.1186,0.002,p < 0.05
+L. plantarum,core0048,894,13,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0048,480,11,2.0,0.0526,0.0348,0.9121,no
+L. delbrueckii,core0050,1086,26,2.0,0.1837,0.1712,0.7003,no
+L. plantarum,core0050,1110,7,1.0,0.0,0.0917,0.5005,no
+L. rhamnosus,core0050,1080,43,4.0,0.1543,0.2402,0.002,p < 0.05
+L. delbrueckii,core0052,792,14,2.0,0.2,0.1331,0.9431,no
+L. plantarum,core0052,762,10,1.0,0.0,0.11,0.3367,no
+L. rhamnosus,core0052,735,29,4.0,0.0755,0.134,0.016,p < 0.05
+L. delbrueckii,core0060,1836,42,2.0,0.0247,0.0728,0.046,p < 0.05
+L. plantarum,core0060,1854,25,1.0,0.0417,0.0908,0.3097,no
+L. rhamnosus,core0060,1827,100,5.0,0.0722,0.169,0.001,p < 0.05
+L. delbrueckii,core0061,687,10,1.0,0.0,0.1146,0.2827,no
+L. plantarum,core0061,690,36,5.0,0.0545,0.0538,0.6144,no
+L. rhamnosus,core0061,687,12,2.0,0.0952,0.1353,0.3956,no
+L. delbrueckii,core0066,918,32,3.0,0.0444,0.0724,0.1588,no
+L. plantarum,core0066,927,14,2.0,0.16,0.2384,0.1898,no
+L. rhamnosus,core0066,921,162,18.0,0.0026,0.0038,0.1449,no
+L. delbrueckii,core0067,1029,38,4.0,0.1761,0.2653,0.003,p < 0.05
+L. plantarum,core0067,1032,17,2.0,0.129,0.4257,0.002,p < 0.05
+L. rhamnosus,core0067,996,182,18.0,0.0103,0.0062,0.993,no
+L. delbrueckii,core0070,411,20,5.0,0.0471,0.1414,0.004,p < 0.05
+L. plantarum,core0070,441,5,1.0,0.25,0.105,1.0,no
+L. rhamnosus,core0070,441,14,3.0,0.0833,0.0773,0.7473,no
+L. delbrueckii,core0071,459,22,5.0,0.0211,0.0089,1.0,no
+L. plantarum,core0071,468,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0071,495,45,9.0,0.0389,0.0286,0.956,no
+L. delbrueckii,core0072,1287,51,4.0,0.1134,0.118,0.4735,no
+L. plantarum,core0072,1287,9,1.0,0.0,0.029,0.7682,no
+L. rhamnosus,core0072,1290,57,4.0,0.289,0.3865,0.001,p < 0.05
+L. delbrueckii,core0075,1290,23,2.0,0.0465,0.0625,0.4535,no
+L. plantarum,core0075,1338,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0075,1326,53,4.0,0.0792,0.1812,0.001,p < 0.05
+L. delbrueckii,core0076,567,7,1.0,0.1667,0.0912,0.951,no
+L. plantarum,core0076,585,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0076,579,22,4.0,0.0513,0.065,0.3756,no
+L. delbrueckii,core0077,1155,33,3.0,0.172,0.1586,0.7502,no
+L. plantarum,core0077,1149,10,1.0,0.1111,0.2008,0.4006,no
+L. rhamnosus,core0077,1485,56,4.0,0.1075,0.1321,0.1139,no
+L. delbrueckii,core0078,1551,60,4.0,0.0609,0.1017,0.005,p < 0.05
+L. plantarum,core0078,1554,39,3.0,0.1081,0.1212,0.3586,no
+L. rhamnosus,core0078,1551,170,11.0,0.1269,0.1884,0.001,p < 0.05
+L. delbrueckii,core0079,1005,33,3.0,0.1505,0.206,0.0719,no
+L. plantarum,core0079,972,8,1.0,0.1429,0.1044,0.9071,no
+L. rhamnosus,core0079,972,46,5.0,0.0791,0.0977,0.1469,no
+L. delbrueckii,core0081,1431,86,6.0,0.0687,0.2048,0.001,p < 0.05
+L. plantarum,core0081,1431,16,1.0,0.0,0.0719,0.2767,no
+L. rhamnosus,core0081,1431,113,8.0,0.1624,0.1892,0.007,p < 0.05
+L. delbrueckii,core0082,552,16,3.0,0.0476,0.0907,0.1648,no
+L. plantarum,core0082,552,6,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0082,558,24,4.0,0.0581,0.0758,0.2867,no
+L. delbrueckii,core0085,1023,26,3.0,0.1806,0.203,0.3177,no
+L. plantarum,core0085,1014,20,2.0,0.027,0.0412,0.4975,no
+L. rhamnosus,core0085,1014,30,3.0,0.0476,0.1844,0.001,p < 0.05
+L. delbrueckii,core0086,480,11,2.0,0.0526,0.1832,0.05,p < 0.05
+L. plantarum,core0086,483,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0086,462,15,3.0,0.0,0.0193,0.3706,no
+L. delbrueckii,core0090,888,28,3.0,0.0385,0.0568,0.2917,no
+L. plantarum,core0090,885,19,2.0,0.1429,0.1275,0.7522,no
+L. rhamnosus,core0090,882,47,5.0,0.1636,0.228,0.003,p < 0.05
+L. delbrueckii,core0091,249,7,3.0,0.0,0.0,1.0,no
+L. plantarum,core0091,249,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0091,249,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0092,828,30,4.0,0.0636,0.0508,0.8561,no
+L. plantarum,core0092,834,9,1.0,0.125,0.2214,0.3836,no
+L. rhamnosus,core0092,846,37,4.0,0.1159,0.2523,0.001,p < 0.05
+L. delbrueckii,core0094,978,17,2.0,0.0645,0.0596,0.7403,no
+L. plantarum,core0094,978,5,1.0,0.0,0.097,0.6124,no
+L. rhamnosus,core0094,972,29,3.0,0.1852,0.2068,0.2967,no
+L. delbrueckii,core0095,1311,31,2.0,0.1186,0.1328,0.4515,no
+L. plantarum,core0095,1350,15,1.0,0.1429,0.1837,0.4885,no
+L. rhamnosus,core0095,1350,40,3.0,0.2807,0.3453,0.044,p < 0.05
+L. delbrueckii,core0097,1617,29,2.0,0.0,0.0168,0.3357,no
+L. plantarum,core0097,1611,18,1.0,0.1176,0.3089,0.023,p < 0.05
+L. rhamnosus,core0097,1602,50,3.0,0.0625,0.1908,0.001,p < 0.05
+L. delbrueckii,core0099,249,5,2.0,0.0,0.0,1.0,no
+L. plantarum,core0099,243,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0099,249,9,4.0,0.2692,0.3878,0.0639,no
+L. delbrueckii,core0102,423,14,3.0,0.0833,0.0977,0.4935,no
+L. plantarum,core0102,360,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0102,372,7,2.0,0.0,0.0,1.0,no
+L. delbrueckii,core0103,1128,27,2.0,0.0,0.0429,0.0929,no
+L. plantarum,core0103,1125,11,1.0,0.0,0.1655,0.1009,no
+L. rhamnosus,core0103,1137,47,4.0,0.0449,0.1094,0.001,p < 0.05
+L. delbrueckii,core0105,555,19,3.0,0.0392,0.0177,0.983,no
+L. plantarum,core0105,555,7,1.0,0.1667,0.2845,0.3806,no
+L. rhamnosus,core0105,555,24,4.0,0.0698,0.0732,0.5604,no
+L. delbrueckii,core0107,240,3,,,,,not testable (<4 informative sites)
+L. plantarum,core0107,285,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0107,261,6,2.0,0.0,0.0678,0.3906,no
+L. delbrueckii,core0108,378,7,2.0,0.0,0.0455,0.5005,no
+L. plantarum,core0108,396,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0108,399,4,1.0,0.6667,0.8407,0.4785,no
+L. delbrueckii,core0111,879,18,2.0,0.0909,0.1436,0.2108,no
+L. plantarum,core0111,885,9,1.0,0.0,0.0829,0.4206,no
+L. rhamnosus,core0111,882,28,3.0,0.0769,0.1156,0.1229,no
+L. delbrueckii,core0113,1521,28,2.0,0.0755,0.0977,0.3556,no
+L. plantarum,core0113,1497,19,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0113,1497,57,4.0,0.0872,0.102,0.2298,no
+L. delbrueckii,core0114,459,9,2.0,0.0667,0.0831,0.6344,no
+L. plantarum,core0114,459,7,2.0,0.0909,0.0463,1.0,no
+L. rhamnosus,core0114,480,21,4.0,0.0676,0.0847,0.3287,no
+L. delbrueckii,core0115,2457,56,2.0,0.0917,0.0723,0.8691,no
+L. plantarum,core0115,2502,27,1.0,0.0,0.1961,0.004,p < 0.05
+L. rhamnosus,core0115,2505,73,3.0,0.1362,0.1667,0.0799,no
+L. delbrueckii,core0117,3663,72,2.0,0.0709,0.067,0.6683,no
+L. plantarum,core0117,3639,17,1.0,0.0625,0.0932,0.5275,no
+L. rhamnosus,core0117,3660,89,2.0,0.08,0.1416,0.003,p < 0.05
+L. delbrueckii,core0119,468,5,1.0,0.0,0.0,1.0,no
+L. plantarum,core0119,468,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0119,468,2,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0120,2082,34,2.0,0.0154,0.0655,0.04,p < 0.05
+L. plantarum,core0120,2094,13,1.0,0.0833,0.0888,0.7173,no
+L. rhamnosus,core0120,2100,55,3.0,0.0755,0.1364,0.005,p < 0.05
+L. delbrueckii,core0121,306,11,4.0,0.0,0.0,1.0,no
+L. plantarum,core0121,306,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0121,306,3,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0122,627,10,2.0,0.0588,0.0668,0.7682,no
+L. plantarum,core0122,627,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0122,630,6,1.0,0.2,0.0644,1.0,no
+L. delbrueckii,core0123,615,9,1.0,0.0,0.0,1.0,no
+L. plantarum,core0123,621,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0123,621,5,1.0,0.25,0.3095,0.6663,no
+L. delbrueckii,core0124,294,4,1.0,0.0,0.0,1.0,no
+L. plantarum,core0124,291,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0124,300,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0125,834,18,2.0,0.0303,0.0905,0.0869,no
+L. plantarum,core0125,837,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0125,834,7,1.0,0.0,0.0,1.0,no
+L. delbrueckii,core0126,273,8,3.0,0.0,0.0,1.0,no
+L. plantarum,core0126,273,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0126,279,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0127,351,4,1.0,0.0,0.0,1.0,no
+L. plantarum,core0127,345,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0127,351,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0128,669,12,2.0,0.0,0.1053,0.029,p < 0.05
+L. plantarum,core0128,651,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0128,660,6,1.0,0.0,0.0,1.0,no
+L. delbrueckii,core0129,441,6,1.0,0.0,0.0,1.0,no
+L. plantarum,core0129,432,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0129,432,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0130,195,1,,,,,not testable (<4 informative sites)
+L. plantarum,core0130,192,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0130,192,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0131,264,2,,,,,not testable (<4 informative sites)
+L. plantarum,core0131,267,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0131,261,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0132,366,4,1.0,0.0,0.0,1.0,no
+L. plantarum,core0132,366,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0132,366,2,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0133,237,7,3.0,0.0,0.0,1.0,no
+L. plantarum,core0133,309,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0133,309,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0134,540,9,2.0,0.1333,0.0842,0.965,no
+L. plantarum,core0134,540,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0134,540,2,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0135,396,6,2.0,0.0,0.0,1.0,no
+L. plantarum,core0135,393,4,1.0,0.0,0.1603,0.5195,no
+L. rhamnosus,core0135,396,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0136,528,11,2.0,0.0,0.017,0.6773,no
+L. plantarum,core0136,534,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0136,528,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0137,357,5,1.0,0.0,0.0,1.0,no
+L. plantarum,core0137,354,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0137,357,3,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0138,510,12,2.0,0.0,0.0,1.0,no
+L. plantarum,core0138,498,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0138,501,3,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0139,183,2,,,,,not testable (<4 informative sites)
+L. plantarum,core0139,180,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0139,183,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0140,438,8,2.0,0.0,0.0,1.0,no
+L. plantarum,core0140,429,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0140,438,5,1.0,0.0,0.0,1.0,no
+L. delbrueckii,core0141,1293,20,2.0,0.0541,0.0374,0.8691,no
+L. plantarum,core0141,1293,5,1.0,0.0,0.0995,0.6024,no
+L. rhamnosus,core0141,1320,20,2.0,0.0541,0.1357,0.0539,no
+L. delbrueckii,core0142,651,13,2.0,0.087,0.1047,0.5644,no
+L. plantarum,core0142,657,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0142,654,8,1.0,0.1429,0.0713,0.965,no
+L. delbrueckii,core0144,348,9,3.0,0.0476,0.0285,1.0,no
+L. plantarum,core0144,363,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0144,363,2,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0145,387,6,2.0,0.0,0.0,1.0,no
+L. plantarum,core0145,387,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0145,387,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0146,936,13,1.0,0.0,0.0886,0.2677,no
+L. plantarum,core0146,942,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0146,936,4,1.0,0.3333,0.4953,0.5145,no
+L. delbrueckii,core0147,381,2,,,,,not testable (<4 informative sites)
+L. plantarum,core0147,381,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0147,378,3,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0148,846,18,2.0,0.0606,0.039,0.9081,no
+L. plantarum,core0148,840,15,2.0,0.037,0.1049,0.1269,no
+L. rhamnosus,core0148,834,13,2.0,0.2609,0.2575,0.6613,no
+L. delbrueckii,core0149,861,24,3.0,0.0152,0.1247,0.002,p < 0.05
+L. plantarum,core0149,885,18,2.0,0.0,0.0525,0.1209,no
+L. rhamnosus,core0149,843,23,3.0,0.1746,0.2444,0.0589,no
+L. delbrueckii,core0150,795,21,3.0,0.0351,0.0297,0.7772,no
+L. plantarum,core0150,798,18,2.0,0.1515,0.183,0.3586,no
+L. rhamnosus,core0150,795,19,2.0,0.0571,0.2632,0.001,p < 0.05
+L. delbrueckii,core0151,786,17,2.0,0.0,0.0503,0.1499,no
+L. plantarum,core0151,786,14,2.0,0.12,0.1884,0.2108,no
+L. rhamnosus,core0151,741,31,4.0,0.0965,0.1688,0.004,p < 0.05
+L. delbrueckii,core0152,441,4,1.0,0.0,0.0,1.0,no
+L. plantarum,core0152,441,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0152,444,2,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0153,393,2,,,,,not testable (<4 informative sites)
+L. plantarum,core0153,390,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0153,390,4,1.0,0.0,0.0,1.0,no
+L. delbrueckii,core0155,699,32,5.0,0.0069,0.0225,0.1019,no
+L. plantarum,core0155,699,7,1.0,0.0,0.0477,0.7143,no
+L. rhamnosus,core0155,699,49,7.0,0.0603,0.0681,0.2957,no
+L. delbrueckii,core0158,495,15,3.0,0.0256,0.0961,0.043,p < 0.05
+L. plantarum,core0158,444,4,1.0,0.0,0.1737,0.4795,no
+L. rhamnosus,core0158,450,25,6.0,0.1008,0.1564,0.018,p < 0.05
+L. delbrueckii,core0159,621,30,5.0,0.0444,0.0527,0.4006,no
+L. plantarum,core0159,579,8,1.0,0.0,0.036,0.7483,no
+L. rhamnosus,core0159,603,14,2.0,0.24,0.2303,0.6953,no
+L. delbrueckii,core0160,651,16,2.0,0.069,0.0403,0.9281,no
+L. plantarum,core0160,636,7,1.0,0.0,0.0485,0.7093,no
+L. rhamnosus,core0160,633,42,7.0,0.1053,0.1554,0.007,p < 0.05
+L. delbrueckii,core0161,2259,65,3.0,0.1164,0.1298,0.3137,no
+L. plantarum,core0161,2265,26,1.0,0.04,0.1364,0.0849,no
+L. rhamnosus,core0161,2250,140,6.0,0.1575,0.2623,0.001,p < 0.05
+L. delbrueckii,core0164,303,8,3.0,0.0,0.0,1.0,no
+L. plantarum,core0164,318,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0164,294,6,2.0,0.0,0.0,1.0,no
+L. delbrueckii,core0165,1440,38,3.0,0.0648,0.0422,0.9421,no
+L. plantarum,core0165,1461,31,2.0,0.0169,0.0513,0.1299,no
+L. rhamnosus,core0165,1452,67,5.0,0.0875,0.1521,0.001,p < 0.05
+L. delbrueckii,core0167,924,25,3.0,0.029,0.1311,0.004,p < 0.05
+L. plantarum,core0167,1020,11,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0167,1032,47,5.0,0.0727,0.1112,0.01,p < 0.05
+L. delbrueckii,core0168,1353,50,4.0,0.0579,0.099,0.02,p < 0.05
+L. plantarum,core0168,1371,21,2.0,0.0,0.0052,0.7962,no
+L. rhamnosus,core0168,1359,102,8.0,0.0833,0.202,0.001,p < 0.05
+L. delbrueckii,core0178,711,26,4.0,0.0638,0.0574,0.7403,no
+L. plantarum,core0178,714,8,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0178,708,34,5.0,0.0968,0.1154,0.2288,no
+L. delbrueckii,core0180,567,18,3.0,0.125,0.1627,0.2557,no
+L. plantarum,core0180,567,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0180,564,16,3.0,0.0238,0.0341,0.5564,no
+L. delbrueckii,core0183,837,35,4.0,0.0,0.0101,0.2248,no
+L. plantarum,core0183,834,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0183,822,35,4.0,0.2308,0.3434,0.001,p < 0.05
+L. delbrueckii,core0184,639,22,3.0,0.0667,0.0902,0.3107,no
+L. plantarum,core0184,639,8,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0184,642,34,5.0,0.2065,0.2456,0.0789,no
+L. delbrueckii,core0190,648,17,3.0,0.1111,0.0742,0.962,no
+L. plantarum,core0190,651,12,2.0,0.1429,0.1821,0.3616,no
+L. rhamnosus,core0190,648,23,4.0,0.0732,0.1142,0.1099,no
+L. delbrueckii,core0191,690,13,2.0,0.0,0.0263,0.4875,no
+L. plantarum,core0191,681,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0191,687,60,9.0,0.0424,0.0564,0.0539,no
+L. delbrueckii,core0195,570,13,2.0,0.0435,0.089,0.2777,no
+L. plantarum,core0195,540,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0195,543,5,1.0,0.25,0.5,0.2008,no
+L. delbrueckii,core0197,1281,42,3.0,0.0667,0.1095,0.04,p < 0.05
+L. plantarum,core0197,1278,10,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0197,1305,39,3.0,0.1081,0.1459,0.0979,no
+L. delbrueckii,core0200,825,16,2.0,0.0345,0.0413,0.6494,no
+L. plantarum,core0200,789,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0200,822,46,6.0,0.0196,0.0527,0.003,p < 0.05
+L. delbrueckii,core0202,912,44,5.0,0.0585,0.0499,0.8062,no
+L. plantarum,core0202,918,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0202,918,36,4.0,0.0149,0.0219,0.3916,no
+L. delbrueckii,core0204,1380,30,2.0,0.0351,0.0406,0.5784,no
+L. plantarum,core0204,1443,11,1.0,0.1,0.0907,0.8352,no
+L. rhamnosus,core0204,1365,73,5.0,0.0714,0.1112,0.004,p < 0.05
+L. delbrueckii,core0205,813,26,3.0,0.0972,0.1068,0.4855,no
+L. plantarum,core0205,801,12,1.0,0.0909,0.1161,0.6274,no
+L. rhamnosus,core0205,795,51,6.0,0.1123,0.174,0.002,p < 0.05
+L. delbrueckii,core0209,264,6,2.0,0.0,0.1329,0.1409,no
+L. plantarum,core0209,264,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0209,264,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0210,1725,30,2.0,0.0877,0.0969,0.5035,no
+L. plantarum,core0210,1728,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0210,1722,46,3.0,0.1364,0.2236,0.002,p < 0.05
+L. delbrueckii,core0212,747,22,3.0,0.0,0.0783,0.003,p < 0.05
+L. plantarum,core0212,729,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0212,681,13,2.0,0.1304,0.1148,0.7832,no
+L. delbrueckii,core0214,636,12,2.0,0.0,0.0,1.0,no
+L. plantarum,core0214,660,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0214,675,19,3.0,0.098,0.1877,0.031,p < 0.05
+L. delbrueckii,core0215,795,20,3.0,0.0185,0.0476,0.1698,no
+L. plantarum,core0215,801,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0215,795,34,4.0,0.1508,0.2019,0.047,p < 0.05
+L. delbrueckii,core0217,1008,21,2.0,0.1026,0.0816,0.8242,no
+L. plantarum,core0217,1017,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0217,1038,45,4.0,0.2529,0.3064,0.026,p < 0.05
+L. delbrueckii,core0218,378,8,2.0,0.0769,0.0742,0.8022,no
+L. plantarum,core0218,357,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0218,372,26,7.0,0.2078,0.2512,0.0659,no
+L. delbrueckii,core0220,555,20,4.0,0.0714,0.1591,0.01,p < 0.05
+L. plantarum,core0220,525,5,1.0,0.0,0.0972,0.6114,no
+L. rhamnosus,core0220,507,17,3.0,0.2667,0.3319,0.1329,no
+L. delbrueckii,core0224,561,13,2.0,0.2174,0.2186,0.6344,no
+L. plantarum,core0224,582,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0224,591,22,4.0,0.0897,0.1725,0.008,p < 0.05
+L. delbrueckii,core0225,1107,24,2.0,0.0444,0.1072,0.0849,no
+L. plantarum,core0225,1140,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0225,1050,36,3.0,0.1275,0.2233,0.004,p < 0.05
+L. delbrueckii,core0226,1641,43,3.0,0.0081,0.0199,0.2418,no
+L. plantarum,core0226,1557,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0226,1569,14,1.0,0.0,0.1623,0.0549,no
+L. delbrueckii,core0227,657,14,2.0,0.0,0.0,1.0,no
+L. plantarum,core0227,645,7,1.0,0.1667,0.0902,0.959,no
+L. rhamnosus,core0227,651,34,5.0,0.1806,0.1939,0.3327,no
+L. delbrueckii,core0232,996,15,2.0,0.0,0.009,0.7562,no
+L. plantarum,core0232,1071,22,2.0,0.0488,0.1148,0.1009,no
+L. rhamnosus,core0232,996,39,4.0,0.1712,0.2423,0.007,p < 0.05
+L. delbrueckii,core0233,957,32,3.0,0.1,0.0774,0.8991,no
+L. plantarum,core0233,1008,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0233,957,12,1.0,0.0909,0.1527,0.4256,no
+L. delbrueckii,core0234,831,19,2.0,0.0571,0.1233,0.1189,no
+L. plantarum,core0234,846,18,2.0,0.0,0.0404,0.2108,no
+L. rhamnosus,core0234,825,23,3.0,0.2698,0.3417,0.0799,no
+L. delbrueckii,core0235,1014,33,3.0,0.0215,0.0652,0.023,p < 0.05
+L. plantarum,core0235,1014,15,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0235,1053,40,4.0,0.1133,0.1545,0.045,p < 0.05
+L. delbrueckii,core0239,540,22,4.0,0.0385,0.0694,0.1249,no
+L. plantarum,core0239,534,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0239,537,13,2.0,0.087,0.193,0.0819,no
+L. delbrueckii,core0240,876,18,2.0,0.0,0.0587,0.0509,no
+L. plantarum,core0240,882,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0240,885,26,3.0,0.0556,0.0527,0.6843,no
+L. delbrueckii,core0241,1017,19,2.0,0.0,0.0242,0.3606,no
+L. plantarum,core0241,999,13,1.0,0.0,0.1241,0.1469,no
+L. rhamnosus,core0241,1026,27,3.0,0.08,0.1875,0.002,p < 0.05
+L. delbrueckii,core0242,930,18,2.0,0.1212,0.0791,0.9151,no
+L. plantarum,core0242,930,10,1.0,0.2222,0.2508,0.6024,no
+L. rhamnosus,core0242,945,28,3.0,0.1026,0.1441,0.1209,no
+L. delbrueckii,core0243,582,12,2.0,0.0,0.0439,0.3357,no
+L. plantarum,core0243,588,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0243,588,11,2.0,0.0526,0.1811,0.0549,no
+L. delbrueckii,core0247,1014,13,1.0,0.0833,0.0794,0.7812,no
+L. plantarum,core0247,1020,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0247,1020,7,1.0,0.0,0.0,1.0,no
+L. delbrueckii,core0248,1209,12,1.0,0.1818,0.1522,0.8012,no
+L. plantarum,core0248,1200,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0248,1188,42,4.0,0.038,0.0395,0.5744,no
+L. delbrueckii,core0249,756,12,2.0,0.0,0.0,1.0,no
+L. plantarum,core0249,756,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0249,753,38,5.0,0.0,0.0115,0.1009,no
+L. delbrueckii,core0250,882,30,3.0,0.0476,0.0557,0.4815,no
+L. plantarum,core0250,867,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0250,891,23,3.0,0.0476,0.1506,0.002,p < 0.05
+L. delbrueckii,core0251,681,30,4.0,0.0545,0.0803,0.1508,no
+L. plantarum,core0251,690,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0251,687,19,3.0,0.2549,0.246,0.6743,no
+L. delbrueckii,core0253,483,14,3.0,0.0556,0.0226,1.0,no
+L. plantarum,core0253,459,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0253,462,40,9.0,0.054,0.0637,0.2158,no
+L. delbrueckii,core0254,534,9,2.0,0.0,0.0,1.0,no
+L. plantarum,core0254,534,8,1.0,0.1429,0.2434,0.4096,no
+L. rhamnosus,core0254,540,11,2.0,0.0,0.2912,0.001,p < 0.05
+L. delbrueckii,core0255,891,20,2.0,0.1081,0.1164,0.5604,no
+L. plantarum,core0255,906,11,1.0,0.0,0.0709,0.3906,no
+L. rhamnosus,core0255,897,49,5.0,0.187,0.2787,0.001,p < 0.05
+L. delbrueckii,core0256,1086,17,2.0,0.0,0.0215,0.4336,no
+L. plantarum,core0256,1095,21,2.0,0.0256,0.1445,0.006,p < 0.05
+L. rhamnosus,core0256,1086,53,5.0,0.1,0.1179,0.1668,no
+L. delbrueckii,core0257,810,20,2.0,0.027,0.0801,0.1518,no
+L. plantarum,core0257,831,15,2.0,0.037,0.0466,0.6214,no
+L. rhamnosus,core0257,822,30,4.0,0.0364,0.1247,0.001,p < 0.05
+L. delbrueckii,core0258,801,17,2.0,0.0323,0.0299,0.8052,no
+L. plantarum,core0258,813,14,2.0,0.0,0.1207,0.01,p < 0.05
+L. rhamnosus,core0258,831,19,2.0,0.0571,0.1223,0.1159,no
+L. delbrueckii,core0260,837,13,2.0,0.0435,0.0751,0.4006,no
+L. plantarum,core0260,840,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0260,855,16,2.0,0.1724,0.1759,0.6034,no
+L. delbrueckii,core0263,441,19,4.0,0.0303,0.0113,1.0,no
+L. plantarum,core0263,426,6,1.0,0.2,0.19,0.7762,no
+L. rhamnosus,core0263,444,26,6.0,0.0963,0.1593,0.003,p < 0.05
+L. delbrueckii,core0264,357,16,4.0,0.1111,0.2084,0.017,p < 0.05
+L. plantarum,core0264,348,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0264,348,40,11.0,0.2299,0.3541,0.001,p < 0.05
+L. delbrueckii,core0265,729,18,2.0,0.0606,0.0254,0.976,no
+L. plantarum,core0265,726,7,1.0,0.0,0.0993,0.4446,no
+L. rhamnosus,core0265,729,21,3.0,0.0175,0.0472,0.1818,no
+L. delbrueckii,core0266,969,47,5.0,0.0091,0.0325,0.01,p < 0.05
+L. plantarum,core0266,972,15,2.0,0.0,0.0385,0.2837,no
+L. rhamnosus,core0266,867,51,6.0,0.2035,0.3322,0.001,p < 0.05
+L. delbrueckii,core0269,1185,39,3.0,0.018,0.0412,0.1099,no
+L. plantarum,core0269,1194,19,2.0,0.1143,0.1515,0.3107,no
+L. rhamnosus,core0269,1188,50,4.0,0.1211,0.2465,0.001,p < 0.05
+L. delbrueckii,core0274,1002,26,3.0,0.0833,0.1192,0.1648,no
+L. plantarum,core0274,1017,27,3.0,0.0667,0.1954,0.002,p < 0.05
+L. rhamnosus,core0274,1002,71,7.0,0.1791,0.2168,0.009,p < 0.05
+L. delbrueckii,core0276,600,9,2.0,0.2,0.2185,0.5934,no
+L. plantarum,core0276,576,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0276,591,24,4.0,0.186,0.3444,0.001,p < 0.05
+L. delbrueckii,core0277,1083,13,1.0,0.0,0.0425,0.5285,no
+L. plantarum,core0277,1080,11,1.0,0.0,0.0522,0.5225,no
+L. rhamnosus,core0277,1077,41,4.0,0.0974,0.1805,0.001,p < 0.05
+L. delbrueckii,core0282,222,8,4.0,0.1818,0.2161,0.3526,no
+L. plantarum,core0282,210,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0282,210,16,8.0,0.0,0.0,1.0,no
+L. delbrueckii,core0283,504,15,3.0,0.1538,0.1715,0.4505,no
+L. plantarum,core0283,513,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0283,486,9,2.0,0.1333,0.1113,0.8611,no
+L. delbrueckii,core0284,540,8,1.0,0.0,0.0701,0.5405,no
+L. plantarum,core0284,543,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0284,543,9,2.0,0.0667,0.0565,0.8362,no
+L. delbrueckii,core0286,960,22,2.0,0.0488,0.0795,0.3117,no
+L. plantarum,core0286,942,8,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0286,921,11,1.0,0.2,0.254,0.4735,no
+L. delbrueckii,core0287,1437,27,2.0,0.0196,0.0167,0.8132,no
+L. plantarum,core0287,1401,6,1.0,0.0,0.0694,0.6533,no
+L. rhamnosus,core0287,1464,30,2.0,0.1754,0.2606,0.035,p < 0.05
+L. delbrueckii,core0288,438,17,4.0,0.0,0.0,1.0,no
+L. plantarum,core0288,426,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0288,429,6,1.0,0.0,0.2696,0.0639,no
+L. delbrueckii,core0291,1188,31,3.0,0.023,0.044,0.1748,no
+L. plantarum,core0291,1203,7,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0291,1203,23,2.0,0.1628,0.238,0.1079,no
+L. delbrueckii,core0294,462,10,2.0,0.0588,0.0206,1.0,no
+L. plantarum,core0294,462,9,2.0,0.0,0.0555,0.3157,no
+L. rhamnosus,core0294,420,23,5.0,0.04,0.0512,0.3716,no
+L. delbrueckii,core0295,609,10,2.0,0.0,0.0,1.0,no
+L. plantarum,core0295,606,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0295,609,13,2.0,0.0,0.0252,0.4845,no
+L. delbrueckii,core0296,1716,34,2.0,0.0,0.02,0.2188,no
+L. plantarum,core0296,1719,16,1.0,0.0,0.1312,0.0799,no
+L. rhamnosus,core0296,1701,46,3.0,0.1136,0.1596,0.028,p < 0.05
+L. delbrueckii,core0297,1155,31,3.0,0.0345,0.0262,0.8262,no
+L. plantarum,core0297,1152,9,1.0,0.0,0.0885,0.3926,no
+L. rhamnosus,core0297,1155,45,4.0,0.0412,0.0708,0.042,p < 0.05
+L. delbrueckii,core0298,1215,26,2.0,0.0816,0.1103,0.3137,no
+L. plantarum,core0298,1215,9,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0298,1215,55,5.0,0.1231,0.1906,0.001,p < 0.05
+L. delbrueckii,core0302,678,16,2.0,0.0,0.1259,0.01,p < 0.05
+L. plantarum,core0302,651,15,2.0,0.037,0.0669,0.4236,no
+L. rhamnosus,core0302,642,29,5.0,0.0846,0.1303,0.022,p < 0.05
+L. delbrueckii,core0304,1002,22,2.0,0.0488,0.0971,0.1698,no
+L. plantarum,core0304,1002,8,1.0,0.1429,0.2477,0.4056,no
+L. rhamnosus,core0304,999,28,3.0,0.0256,0.1184,0.001,p < 0.05
+L. delbrueckii,core0305,849,32,4.0,0.0169,0.0721,0.002,p < 0.05
+L. plantarum,core0305,843,9,1.0,0.0,0.1944,0.0889,no
+L. rhamnosus,core0305,858,30,3.0,0.119,0.1573,0.1419,no
+L. delbrueckii,core0307,942,17,2.0,0.0645,0.0423,0.8981,no
+L. plantarum,core0307,957,13,1.0,0.0833,0.0638,0.8701,no
+L. rhamnosus,core0307,939,34,4.0,0.1111,0.1046,0.6953,no
+L. delbrueckii,core0308,354,10,3.0,0.1667,0.132,0.8921,no
+L. plantarum,core0308,384,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0308,363,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0309,2160,93,4.0,0.0994,0.1967,0.001,p < 0.05
+L. plantarum,core0309,2139,18,1.0,0.1176,0.0938,0.8292,no
+L. rhamnosus,core0309,2142,68,3.0,0.0657,0.0936,0.0579,no
+L. delbrueckii,core0310,960,29,3.0,0.0,0.0077,0.4805,no
+L. plantarum,core0310,963,7,1.0,0.0,0.0445,0.7333,no
+L. rhamnosus,core0310,963,37,4.0,0.2754,0.2865,0.4066,no
+L. delbrueckii,core0311,1380,27,2.0,0.0,0.0237,0.2398,no
+L. plantarum,core0311,1377,17,1.0,0.0,0.1449,0.037,p < 0.05
+L. rhamnosus,core0311,1377,77,6.0,0.0862,0.1439,0.001,p < 0.05
+L. delbrueckii,core0312,1110,29,3.0,0.0123,0.0393,0.1159,no
+L. plantarum,core0312,1089,20,2.0,0.0,0.0,1.0,no
+L. rhamnosus,core0312,1089,41,4.0,0.1104,0.1164,0.4486,no
+L. delbrueckii,core0314,1365,41,3.0,0.0085,0.0107,0.6414,no
+L. plantarum,core0314,1344,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0314,1335,29,2.0,0.0364,0.0558,0.3377,no
+L. delbrueckii,core0316,444,12,3.0,0.1667,0.1664,0.6523,no
+L. plantarum,core0316,420,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0316,453,18,4.0,0.0161,0.0395,0.1798,no
+L. delbrueckii,core0321,1161,16,1.0,0.0,0.0085,0.8731,no
+L. plantarum,core0321,1158,7,1.0,0.0,0.1,0.4545,no
+L. rhamnosus,core0321,1161,65,6.0,0.1084,0.2325,0.001,p < 0.05
+L. delbrueckii,core0323,1125,21,2.0,0.0256,0.0497,0.3636,no
+L. plantarum,core0323,1131,14,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0323,1128,62,5.0,0.139,0.2459,0.001,p < 0.05
+L. delbrueckii,core0325,651,20,3.0,0.0926,0.112,0.3986,no
+L. plantarum,core0325,672,10,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0325,669,40,6.0,0.0776,0.1617,0.001,p < 0.05
+L. delbrueckii,core0326,2388,76,3.0,0.0495,0.0902,0.007,p < 0.05
+L. plantarum,core0326,2547,26,1.0,0.04,0.0789,0.3596,no
+L. rhamnosus,core0326,2463,110,4.0,0.0791,0.1021,0.034,p < 0.05
+L. delbrueckii,core0329,231,6,3.0,0.1667,0.1338,1.0,no
+L. plantarum,core0329,216,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0329,210,3,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0330,552,7,1.0,0.1667,0.1968,0.6963,no
+L. plantarum,core0330,558,6,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0330,552,8,1.0,0.0,0.0687,0.5495,no
+L. delbrueckii,core0333,549,13,2.0,0.087,0.0772,0.7692,no
+L. plantarum,core0333,561,14,2.0,0.08,0.1096,0.4406,no
+L. rhamnosus,core0333,573,22,4.0,0.0769,0.1253,0.0669,no
+L. delbrueckii,core0339,249,6,2.0,0.0,0.0,1.0,no
+L. plantarum,core0339,252,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0339,252,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0342,1188,14,1.0,0.0769,0.0561,0.8791,no
+L. plantarum,core0342,1185,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0342,1188,16,1.0,0.0667,0.2339,0.031,p < 0.05
+L. delbrueckii,core0343,1323,25,2.0,0.0213,0.0474,0.2757,no
+L. plantarum,core0343,1320,7,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0343,1338,33,2.0,0.0,0.0638,0.006,p < 0.05
+L. delbrueckii,core0345,600,16,3.0,0.0952,0.0833,0.7902,no
+L. plantarum,core0345,591,6,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0345,597,11,2.0,0.0,0.1089,0.0709,no
+L. delbrueckii,core0347,954,30,3.0,0.0714,0.0671,0.6923,no
+L. plantarum,core0347,948,16,2.0,0.0,0.2141,0.002,p < 0.05
+L. rhamnosus,core0347,948,37,4.0,0.058,0.1171,0.006,p < 0.05
+L. delbrueckii,core0351,1053,30,3.0,0.0595,0.069,0.4555,no
+L. plantarum,core0351,1065,20,2.0,0.0,0.1939,0.001,p < 0.05
+L. rhamnosus,core0351,1050,29,3.0,0.1111,0.2187,0.002,p < 0.05
+L. delbrueckii,core0352,711,10,1.0,0.0,0.0414,0.6523,no
+L. plantarum,core0352,669,12,2.0,0.0,0.1222,0.036,p < 0.05
+L. rhamnosus,core0352,687,28,4.0,0.1373,0.2818,0.001,p < 0.05
+L. delbrueckii,core0356,912,28,3.0,0.0,0.0444,0.011,p < 0.05
+L. plantarum,core0356,894,12,1.0,0.0,0.0921,0.2837,no
+L. rhamnosus,core0356,900,43,5.0,0.15,0.2036,0.013,p < 0.05
+L. delbrueckii,core0357,1695,50,3.0,0.0208,0.0473,0.039,p < 0.05
+L. plantarum,core0357,1686,17,1.0,0.0,0.1902,0.007,p < 0.05
+L. rhamnosus,core0357,1680,94,6.0,0.2026,0.2885,0.001,p < 0.05
+L. delbrueckii,core0358,471,10,2.0,0.0588,0.0226,1.0,no
+L. plantarum,core0358,459,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0358,453,27,6.0,0.1064,0.1497,0.027,p < 0.05
+L. delbrueckii,core0359,1197,22,2.0,0.0732,0.0615,0.7872,no
+L. plantarum,core0359,1224,18,1.0,0.0,0.1923,0.009,p < 0.05
+L. rhamnosus,core0359,1197,48,4.0,0.1044,0.1638,0.002,p < 0.05
+L. delbrueckii,core0365,927,87,9.0,0.103,0.3372,0.001,p < 0.05
+L. plantarum,core0365,933,19,2.0,0.0,0.1509,0.003,p < 0.05
+L. rhamnosus,core0365,957,42,4.0,0.0886,0.0932,0.4845,no
+L. delbrueckii,core0366,792,19,2.0,0.0571,0.0523,0.7413,no
+L. plantarum,core0366,789,23,3.0,0.0476,0.0725,0.2517,no
+L. rhamnosus,core0366,783,59,8.0,0.1284,0.1975,0.001,p < 0.05
+L. delbrueckii,core0370,957,15,2.0,0.037,0.0561,0.5065,no
+L. plantarum,core0370,960,6,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0370,957,18,2.0,0.2424,0.2194,0.7762,no
+L. delbrueckii,core0372,876,18,2.0,0.0303,0.052,0.4575,no
+L. plantarum,core0372,885,11,1.0,0.0,0.0185,0.8152,no
+L. rhamnosus,core0372,882,43,5.0,0.055,0.1292,0.001,p < 0.05
+L. delbrueckii,core0373,894,28,3.0,0.0769,0.0766,0.6374,no
+L. plantarum,core0373,915,8,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0373,879,35,4.0,0.0385,0.067,0.0779,no
+L. delbrueckii,core0374,351,10,3.0,0.0,0.0,1.0,no
+L. plantarum,core0374,381,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0374,384,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0376,600,11,2.0,0.0526,0.0397,0.8731,no
+L. plantarum,core0376,597,11,2.0,0.0,0.0373,0.3906,no
+L. rhamnosus,core0376,615,27,4.0,0.1735,0.1572,0.7522,no
+L. delbrueckii,core0377,717,13,2.0,0.1304,0.0915,0.9231,no
+L. plantarum,core0377,714,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0377,744,25,3.0,0.0145,0.0634,0.021,p < 0.05
+L. delbrueckii,core0380,1203,28,2.0,0.0189,0.0323,0.4476,no
+L. plantarum,core0380,1287,8,1.0,0.2857,0.0729,1.0,no
+L. rhamnosus,core0380,1308,18,1.0,0.0,0.0258,0.6074,no
+L. delbrueckii,core0381,1305,26,2.0,0.0408,0.0713,0.2567,no
+L. plantarum,core0381,1308,17,1.0,0.0625,0.1533,0.1898,no
+L. rhamnosus,core0381,1305,36,3.0,0.0882,0.1079,0.2737,no
+L. delbrueckii,core0382,273,7,3.0,0.0,0.0,1.0,no
+L. plantarum,core0382,273,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0382,273,5,2.0,0.0,0.0,1.0,no
+L. delbrueckii,core0383,1251,24,2.0,0.0,0.0262,0.2338,no
+L. plantarum,core0383,1266,15,1.0,0.0,0.0101,0.8581,no
+L. rhamnosus,core0383,1263,92,7.0,0.0406,0.0646,0.005,p < 0.05
+L. delbrueckii,core0388,504,21,4.0,0.0,0.0139,0.2757,no
+L. plantarum,core0388,501,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0388,498,24,5.0,0.1524,0.2183,0.018,p < 0.05
+L. delbrueckii,core0391,435,12,3.0,0.0,0.0,1.0,no
+L. plantarum,core0391,444,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0391,444,20,5.0,0.1529,0.2163,0.028,p < 0.05
+L. delbrueckii,core0404,906,25,3.0,0.087,0.0919,0.5554,no
+L. plantarum,core0404,927,8,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0404,921,27,3.0,0.0267,0.0933,0.012,p < 0.05
+L. delbrueckii,core0407,636,18,3.0,0.0208,0.0378,0.3826,no
+L. plantarum,core0407,672,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0407,675,6,1.0,0.0,0.0,1.0,no
+L. delbrueckii,core0412,933,14,2.0,0.08,0.1873,0.0689,no
+L. plantarum,core0412,927,12,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0412,930,30,3.0,0.119,0.2304,0.003,p < 0.05
+L. delbrueckii,core0414,1080,31,3.0,0.023,0.0822,0.014,p < 0.05
+L. plantarum,core0414,1089,11,1.0,0.0,0.0892,0.3347,no
+L. rhamnosus,core0414,1071,34,3.0,0.0,0.0142,0.2008,no
+L. delbrueckii,core0416,909,31,3.0,0.069,0.0503,0.8881,no
+L. plantarum,core0416,936,9,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0416,933,39,4.0,0.137,0.2283,0.001,p < 0.05
+L. delbrueckii,core0424,630,19,3.0,0.0196,0.0763,0.042,p < 0.05
+L. plantarum,core0424,621,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0424,624,16,3.0,0.119,0.1001,0.8152,no
+L. delbrueckii,core0425,558,10,2.0,0.1176,0.1137,0.7473,no
+L. plantarum,core0425,567,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0425,573,21,4.0,0.1486,0.153,0.5714,no
+L. delbrueckii,core0426,462,17,4.0,0.1034,0.0805,0.8891,no
+L. plantarum,core0426,339,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0426,396,4,1.0,0.0,0.1683,0.4955,no
+L. delbrueckii,core0429,1677,39,2.0,0.0133,0.053,0.0629,no
+L. plantarum,core0429,1653,21,1.0,0.0,0.0656,0.1798,no
+L. rhamnosus,core0429,1671,49,3.0,0.1702,0.2516,0.004,p < 0.05
+L. delbrueckii,core0430,450,14,3.0,0.0,0.0,1.0,no
+L. plantarum,core0430,447,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0430,549,34,6.0,0.224,0.2148,0.7203,no
+L. delbrueckii,core0431,912,29,3.0,0.0741,0.0595,0.8452,no
+L. plantarum,core0431,921,14,2.0,0.16,0.3852,0.012,p < 0.05
+L. rhamnosus,core0431,918,33,4.0,0.1803,0.3066,0.001,p < 0.05
+L. delbrueckii,core0432,279,6,2.0,0.0,0.0677,0.3916,no
+L. plantarum,core0432,267,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0432,264,5,2.0,0.1429,0.202,0.5235,no
+L. delbrueckii,core0457,690,42,6.0,0.1169,0.12,0.4965,no
+L. plantarum,core0457,705,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0457,708,32,5.0,0.1655,0.1534,0.7722,no
+L. delbrueckii,core0461,1836,59,3.0,0.0175,0.0184,0.6224,no
+L. plantarum,core0461,1878,38,2.0,0.0685,0.0818,0.4086,no
+L. rhamnosus,core0461,1767,100,6.0,0.1952,0.4031,0.001,p < 0.05
+L. delbrueckii,core0463,909,24,3.0,0.0,0.0336,0.0699,no
+L. plantarum,core0463,897,4,1.0,0.0,0.165,0.5055,no
+L. rhamnosus,core0463,894,39,4.0,0.1712,0.2117,0.0729,no
+L. delbrueckii,core0465,903,28,3.0,0.0641,0.0812,0.3606,no
+L. plantarum,core0465,906,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0465,900,38,4.0,0.0986,0.2052,0.001,p < 0.05
+L. delbrueckii,core0466,522,17,3.0,0.0667,0.072,0.5894,no
+L. plantarum,core0466,477,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0466,456,8,2.0,0.0769,0.1766,0.2068,no
+L. delbrueckii,core0467,945,37,4.0,0.0,0.0106,0.1728,no
+L. plantarum,core0467,969,12,1.0,0.0,0.2437,0.022,p < 0.05
+L. rhamnosus,core0467,984,37,4.0,0.1232,0.2545,0.001,p < 0.05
+L. delbrueckii,core0468,174,2,,,,,not testable (<4 informative sites)
+L. plantarum,core0468,186,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0468,174,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0471,1308,35,3.0,0.0505,0.0798,0.1788,no
+L. plantarum,core0471,1323,16,1.0,0.0,0.0332,0.5614,no
+L. rhamnosus,core0471,1341,83,6.0,0.1279,0.1799,0.001,p < 0.05
+L. delbrueckii,core0472,894,19,2.0,0.0857,0.0761,0.7473,no
+L. plantarum,core0472,876,24,3.0,0.0303,0.1201,0.002,p < 0.05
+L. rhamnosus,core0472,876,37,4.0,0.029,0.0569,0.0679,no
+L. delbrueckii,core0474,531,10,2.0,0.1176,0.1321,0.5904,no
+L. plantarum,core0474,540,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0474,522,18,3.0,0.0208,0.0251,0.6244,no
+L. delbrueckii,core0475,885,12,1.0,0.0909,0.1074,0.6853,no
+L. plantarum,core0475,942,19,2.0,0.0,0.0,1.0,no
+L. rhamnosus,core0475,894,35,4.0,0.0462,0.0588,0.3077,no
+L. delbrueckii,core0476,1317,26,2.0,0.0204,0.049,0.2547,no
+L. plantarum,core0476,1323,19,1.0,0.1667,0.3745,0.022,p < 0.05
+L. rhamnosus,core0476,1320,57,4.0,0.1422,0.1482,0.4266,no
+L. delbrueckii,core0477,2172,44,2.0,0.0588,0.1272,0.007,p < 0.05
+L. plantarum,core0477,2145,31,1.0,0.0667,0.0911,0.4396,no
+L. rhamnosus,core0477,2082,95,5.0,0.0674,0.1096,0.001,p < 0.05
+L. delbrueckii,core0479,768,16,2.0,0.0345,0.0825,0.2188,no
+L. plantarum,core0479,765,10,1.0,0.1111,0.0894,0.8571,no
+L. rhamnosus,core0479,756,47,6.0,0.092,0.1138,0.0769,no
+L. delbrueckii,core0480,855,19,2.0,0.0857,0.0984,0.5485,no
+L. plantarum,core0480,852,11,1.0,0.1,0.0873,0.8042,no
+L. rhamnosus,core0480,855,37,4.0,0.0725,0.0973,0.1518,no
+L. delbrueckii,core0481,228,8,4.0,0.1818,0.2129,0.4216,no
+L. plantarum,core0481,219,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0481,240,11,5.0,0.075,0.0544,1.0,no
+L. delbrueckii,core0482,843,17,2.0,0.0,0.0297,0.3497,no
+L. plantarum,core0482,849,8,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0482,840,19,2.0,0.0,0.1025,0.007,p < 0.05
+L. delbrueckii,core0483,660,20,3.0,0.0556,0.0209,0.998,no
+L. plantarum,core0483,636,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0483,639,35,5.0,0.1375,0.2641,0.001,p < 0.05
+L. delbrueckii,core0484,1188,34,3.0,0.0521,0.0324,0.95,no
+L. plantarum,core0484,1221,23,2.0,0.0698,0.0813,0.5255,no
+L. rhamnosus,core0484,1194,42,4.0,0.1456,0.2112,0.005,p < 0.05
+L. delbrueckii,core0487,1500,39,3.0,0.0721,0.0902,0.3027,no
+L. plantarum,core0487,1473,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0487,1455,40,3.0,0.0702,0.1641,0.001,p < 0.05
+L. delbrueckii,core0488,1023,14,1.0,0.0,0.0752,0.3297,no
+L. plantarum,core0488,1026,6,1.0,0.2,0.068,1.0,no
+L. rhamnosus,core0488,1029,37,4.0,0.0942,0.1879,0.001,p < 0.05
+L. delbrueckii,core0489,885,22,2.0,0.0488,0.0611,0.5155,no
+L. plantarum,core0489,885,10,1.0,0.1111,0.0207,1.0,no
+L. rhamnosus,core0489,876,32,4.0,0.1186,0.167,0.045,p < 0.05
+L. delbrueckii,core0490,300,13,4.0,0.0714,0.066,0.7473,no
+L. plantarum,core0490,312,4,1.0,0.0,0.3357,0.1628,no
+L. rhamnosus,core0490,330,9,3.0,0.0,0.0283,0.4066,no
+L. delbrueckii,core0491,525,12,2.0,0.0476,0.062,0.6084,no
+L. plantarum,core0491,516,7,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0491,525,18,3.0,0.125,0.123,0.6404,no
+L. delbrueckii,core0492,2274,48,2.0,0.0538,0.0596,0.5095,no
+L. plantarum,core0492,2334,51,2.0,0.0101,0.2134,0.001,p < 0.05
+L. rhamnosus,core0492,2292,196,9.0,0.1588,0.3074,0.001,p < 0.05
+L. delbrueckii,core0494,1836,36,2.0,0.0,0.0016,0.8911,no
+L. plantarum,core0494,1833,23,1.0,0.0455,0.1707,0.047,p < 0.05
+L. rhamnosus,core0494,1836,76,4.0,0.1361,0.2653,0.001,p < 0.05
+L. delbrueckii,core0495,1137,33,3.0,0.0215,0.0415,0.2008,no
+L. plantarum,core0495,1140,7,1.0,0.0,0.0498,0.7013,no
+L. rhamnosus,core0495,1158,44,4.0,0.1265,0.2207,0.001,p < 0.05
+L. delbrueckii,core0497,615,30,5.0,0.0074,0.0358,0.017,p < 0.05
+L. plantarum,core0497,606,26,4.0,0.0,0.003,0.7183,no
+L. rhamnosus,core0497,591,18,3.0,0.125,0.1308,0.5754,no
+L. delbrueckii,core0498,1041,55,5.0,0.1077,0.0887,0.9391,no
+L. plantarum,core0498,1041,72,7.0,0.0,0.0007,0.6843,no
+L. rhamnosus,core0498,1044,24,2.0,0.2222,0.2375,0.4845,no
+L. delbrueckii,core0499,939,31,3.0,0.0115,0.0042,0.972,no
+L. plantarum,core0499,999,91,9.0,0.0,0.0003,0.7902,no
+L. rhamnosus,core0499,945,58,6.0,0.1988,0.3588,0.001,p < 0.05
+L. delbrueckii,core0501,894,16,2.0,0.069,0.1687,0.0549,no
+L. plantarum,core0501,921,92,10.0,0.0012,0.0005,0.962,no
+L. rhamnosus,core0501,903,66,7.0,0.1037,0.3824,0.001,p < 0.05
+L. delbrueckii,core0502,360,6,2.0,0.0,0.0,1.0,no
+L. plantarum,core0502,351,13,4.0,0.0238,0.0257,0.7123,no
+L. rhamnosus,core0502,351,6,2.0,0.0,0.0,1.0,no
+L. delbrueckii,core0504,282,10,4.0,0.0,0.0,1.0,no
+L. plantarum,core0504,303,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0504,297,7,2.0,0.0,0.0467,0.4865,no
+L. delbrueckii,core0505,276,3,,,,,not testable (<4 informative sites)
+L. plantarum,core0505,297,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0505,291,4,1.0,0.3333,0.662,0.3526,no
+L. delbrueckii,core0506,1149,18,2.0,0.1515,0.1482,0.6783,no
+L. plantarum,core0506,1215,20,2.0,0.027,0.0557,0.3347,no
+L. rhamnosus,core0506,1206,37,3.0,0.181,0.3198,0.001,p < 0.05
+L. delbrueckii,core0507,474,16,3.0,0.0952,0.141,0.2068,no
+L. plantarum,core0507,474,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0507,477,3,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0509,1695,36,2.0,0.087,0.0585,0.9241,no
+L. plantarum,core0509,1707,7,1.0,0.0,0.2848,0.0669,no
+L. rhamnosus,core0509,1728,72,4.0,0.1871,0.2459,0.002,p < 0.05
+L. delbrueckii,core0510,1245,43,3.0,0.0163,0.0573,0.016,p < 0.05
+L. plantarum,core0510,1275,10,1.0,0.0,0.1549,0.1009,no
+L. rhamnosus,core0510,1239,39,3.0,0.1622,0.2359,0.012,p < 0.05
+L. delbrueckii,core0512,729,14,2.0,0.04,0.0322,0.8432,no
+L. plantarum,core0512,777,12,2.0,0.0,0.0273,0.4895,no
+L. rhamnosus,core0512,750,17,2.0,0.2581,0.2944,0.3676,no
+L. delbrueckii,core0513,555,14,3.0,0.2222,0.1543,0.977,no
+L. plantarum,core0513,561,7,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0513,555,20,4.0,0.3143,0.424,0.015,p < 0.05
+L. delbrueckii,core0514,723,18,2.0,0.0,0.0125,0.6264,no
+L. plantarum,core0514,720,11,2.0,0.0,0.0191,0.6384,no
+L. rhamnosus,core0514,717,26,4.0,0.1064,0.2464,0.001,p < 0.05
+L. delbrueckii,core0515,1026,26,3.0,0.0,0.0127,0.3267,no
+L. plantarum,core0515,876,7,1.0,0.0,0.0472,0.7173,no
+L. rhamnosus,core0515,879,25,3.0,0.3043,0.324,0.3856,no
+L. delbrueckii,core0516,759,15,2.0,0.0,0.0279,0.4066,no
+L. plantarum,core0516,801,9,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0516,786,20,3.0,0.037,0.0633,0.2677,no
+L. delbrueckii,core0517,1008,22,2.0,0.0,0.0135,0.5275,no
+L. plantarum,core0517,756,58,8.0,0.0023,0.0309,0.001,p < 0.05
+L. rhamnosus,core0517,741,26,4.0,0.2553,0.3032,0.1069,no
+L. delbrueckii,core0523,222,3,,,,,not testable (<4 informative sites)
+L. plantarum,core0523,228,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0523,219,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0525,618,13,2.0,0.0,0.0129,0.7043,no
+L. plantarum,core0525,630,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0525,624,25,4.0,0.0333,0.0726,0.0559,no
+L. delbrueckii,core0526,345,10,3.0,0.125,0.114,0.7752,no
+L. plantarum,core0526,354,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0526,345,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0527,735,28,4.0,0.0784,0.0933,0.3497,no
+L. plantarum,core0527,738,8,1.0,0.1429,0.145,0.7532,no
+L. rhamnosus,core0527,783,38,5.0,0.2686,0.2786,0.3906,no
+L. delbrueckii,core0528,501,14,3.0,0.0,0.0764,0.03,p < 0.05
+L. plantarum,core0528,522,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0528,516,32,6.0,0.1345,0.2047,0.002,p < 0.05
+L. delbrueckii,core0529,270,5,2.0,0.0,0.0,1.0,no
+L. plantarum,core0529,270,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0529,273,2,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0531,339,15,4.0,0.12,0.0864,0.9421,no
+L. plantarum,core0531,345,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0531,339,20,6.0,0.303,0.3848,0.012,p < 0.05
+L. delbrueckii,core0533,3558,93,3.0,0.1136,0.196,0.001,p < 0.05
+L. plantarum,core0533,3555,31,1.0,0.0333,0.3819,0.001,p < 0.05
+L. rhamnosus,core0533,3552,190,5.0,0.1797,0.3178,0.001,p < 0.05
+L. delbrueckii,core0537,2037,48,2.0,0.086,0.0987,0.4146,no
+L. plantarum,core0537,2037,46,2.0,0.0674,0.076,0.4585,no
+L. rhamnosus,core0537,2037,83,4.0,0.2019,0.2896,0.001,p < 0.05
+L. delbrueckii,core0539,360,4,1.0,0.0,0.0,1.0,no
+L. plantarum,core0539,360,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0539,360,4,1.0,0.0,0.171,0.4875,no
+L. delbrueckii,core0540,183,1,,,,,not testable (<4 informative sites)
+L. plantarum,core0540,183,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0540,183,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0541,681,32,5.0,0.1586,0.2377,0.004,p < 0.05
+L. plantarum,core0541,657,11,2.0,0.2105,0.2192,0.5814,no
+L. rhamnosus,core0541,666,33,5.0,0.14,0.1671,0.1608,no
+L. delbrueckii,core0542,891,25,3.0,0.1159,0.167,0.1209,no
+L. plantarum,core0542,894,24,3.0,0.0606,0.1591,0.005,p < 0.05
+L. rhamnosus,core0542,903,51,6.0,0.186,0.2771,0.001,p < 0.05
+L. delbrueckii,core0546,945,15,2.0,0.0,0.0279,0.4126,no
+L. plantarum,core0546,951,13,1.0,0.0,0.0525,0.4755,no
+L. rhamnosus,core0546,954,47,5.0,0.0773,0.0727,0.7043,no
+L. delbrueckii,core0548,219,4,2.0,0.2,0.3308,0.3467,no
+L. plantarum,core0548,210,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0548,240,6,2.0,0.0,0.0,1.0,no
+L. delbrueckii,core0549,612,11,2.0,0.0526,0.0697,0.6214,no
+L. plantarum,core0549,618,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0549,624,11,2.0,0.1579,0.1807,0.5425,no
+L. delbrueckii,core0553,237,4,2.0,0.2,0.1688,1.0,no
+L. plantarum,core0553,228,7,3.0,0.2,0.2877,0.2867,no
+L. rhamnosus,core0553,225,6,3.0,0.0,0.0,1.0,no
+L. delbrueckii,core0554,1368,39,3.0,0.0721,0.0864,0.3487,no
+L. plantarum,core0554,1341,11,1.0,0.0,0.0933,0.2617,no
+L. rhamnosus,core0554,1347,85,6.0,0.1145,0.1543,0.003,p < 0.05
+L. delbrueckii,core0555,849,19,2.0,0.0857,0.1081,0.4585,no
+L. plantarum,core0555,858,9,1.0,0.0,0.0288,0.7702,no
+L. rhamnosus,core0555,849,21,2.0,0.1026,0.1407,0.2867,no
+L. delbrueckii,core0556,396,10,3.0,0.0,0.0221,0.4705,no
+L. plantarum,core0556,417,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0556,453,13,3.0,0.0,0.0,1.0,no
+L. delbrueckii,core0557,432,5,1.0,0.0,0.0,1.0,no
+L. plantarum,core0557,456,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0557,462,8,2.0,0.0769,0.0382,1.0,no
+L. delbrueckii,core0558,564,16,3.0,0.1429,0.2089,0.1229,no
+L. plantarum,core0558,555,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0558,561,9,2.0,0.1333,0.1077,0.8382,no
+L. delbrueckii,core0559,1104,22,2.0,0.0488,0.0741,0.3806,no
+L. plantarum,core0559,1059,18,2.0,0.0909,0.2199,0.011,p < 0.05
+L. rhamnosus,core0559,1065,42,4.0,0.1266,0.1816,0.019,p < 0.05
+L. delbrueckii,core0560,297,1,,,,,not testable (<4 informative sites)
+L. plantarum,core0560,276,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0560,288,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0561,309,4,1.0,0.0,0.0,1.0,no
+L. plantarum,core0561,306,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0561,309,5,2.0,0.0,0.0,1.0,no
+L. delbrueckii,core0563,1263,33,3.0,0.086,0.1099,0.2428,no
+L. plantarum,core0563,1239,26,2.0,0.0,0.068,0.012,p < 0.05
+L. rhamnosus,core0563,1242,77,6.0,0.1088,0.1422,0.007,p < 0.05
+L. delbrueckii,core0565,579,18,3.0,0.0,0.0201,0.2897,no
+L. plantarum,core0565,576,35,6.0,0.0,0.0017,0.6713,no
+L. rhamnosus,core0565,567,20,4.0,0.1,0.0904,0.7662,no
+L. delbrueckii,core0569,672,39,6.0,0.0235,0.0771,0.001,p < 0.05
+L. plantarum,core0569,678,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0569,684,55,8.0,0.052,0.0545,0.4675,no
+L. delbrueckii,core0571,720,17,2.0,0.0645,0.089,0.4016,no
+L. plantarum,core0571,729,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0571,726,31,4.0,0.0526,0.0629,0.3716,no
+L. delbrueckii,core0572,1293,26,2.0,0.1429,0.1615,0.4176,no
+L. plantarum,core0572,1296,10,1.0,0.1111,0.1536,0.5784,no
+L. rhamnosus,core0572,1293,76,6.0,0.1678,0.1736,0.3756,no
+L. delbrueckii,core0573,1122,82,7.0,0.1209,0.1602,0.005,p < 0.05
+L. plantarum,core0573,1128,10,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0573,1113,54,5.0,0.1412,0.167,0.0799,no
+L. delbrueckii,core0574,489,28,6.0,0.2517,0.2568,0.4805,no
+L. plantarum,core0574,480,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0574,486,14,3.0,0.2222,0.2628,0.3197,no
+L. delbrueckii,core0580,399,11,3.0,0.0741,0.1267,0.2388,no
+L. plantarum,core0580,411,6,1.0,0.0,0.1374,0.4565,no
+L. rhamnosus,core0580,405,12,3.0,0.0333,0.0458,0.5574,no
+L. delbrueckii,core0581,225,4,2.0,0.0,0.0,1.0,no
+L. plantarum,core0581,219,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0581,252,2,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0582,669,20,3.0,0.0185,0.1649,0.002,p < 0.05
+L. plantarum,core0582,681,6,1.0,0.2,0.3334,0.4006,no
+L. rhamnosus,core0582,687,33,5.0,0.1667,0.197,0.1379,no
+L. delbrueckii,core0584,2112,56,3.0,0.142,0.136,0.6943,no
+L. plantarum,core0584,2034,88,4.0,0.0175,0.252,0.001,p < 0.05
+L. rhamnosus,core0584,2124,103,5.0,0.148,0.2568,0.001,p < 0.05
+L. delbrueckii,core0586,486,13,3.0,0.1818,0.1783,0.6803,no
+L. plantarum,core0586,480,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0586,468,29,6.0,0.3399,0.3721,0.1588,no
+L. delbrueckii,core0588,1047,29,3.0,0.0617,0.0563,0.7163,no
+L. plantarum,core0588,1044,11,1.0,0.0,0.0185,0.8152,no
+L. rhamnosus,core0588,1044,44,4.0,0.1687,0.1508,0.8262,no
+L. delbrueckii,core0589,348,14,4.0,0.0652,0.0658,0.6543,no
+L. plantarum,core0589,357,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0589,384,16,4.0,0.0926,0.0419,1.0,no
+L. delbrueckii,core0590,762,22,3.0,0.0833,0.0729,0.7802,no
+L. plantarum,core0590,765,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0590,759,37,5.0,0.1118,0.1308,0.2128,no
+L. delbrueckii,core0591,960,28,3.0,0.0513,0.0412,0.8152,no
+L. plantarum,core0591,921,11,1.0,0.1,0.162,0.4545,no
+L. rhamnosus,core0591,990,60,6.0,0.1799,0.214,0.021,p < 0.05
+L. delbrueckii,core0593,711,14,2.0,0.04,0.1192,0.1558,no
+L. plantarum,core0593,684,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0593,684,41,6.0,0.1244,0.2639,0.001,p < 0.05
+L. delbrueckii,core0594,576,16,3.0,0.0,0.0,1.0,no
+L. plantarum,core0594,552,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0594,546,39,7.0,0.0694,0.1146,0.009,p < 0.05
+L. delbrueckii,core0596,345,4,1.0,0.0,0.0,1.0,no
+L. plantarum,core0596,354,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0596,357,6,2.0,0.3333,0.2696,0.9261,no
+L. delbrueckii,core0597,591,13,2.0,0.0,0.0133,0.6943,no
+L. plantarum,core0597,615,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0597,597,32,5.0,0.0621,0.1172,0.009,p < 0.05
+L. delbrueckii,core0599,1107,18,2.0,0.0303,0.0591,0.3497,no
+L. plantarum,core0599,1134,14,1.0,0.1538,0.2612,0.2298,no
+L. rhamnosus,core0599,1122,57,5.0,0.1852,0.241,0.004,p < 0.05
+L. delbrueckii,core0600,354,7,2.0,0.0909,0.0473,1.0,no
+L. plantarum,core0600,354,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0600,354,7,2.0,0.0,0.0957,0.2038,no
+L. delbrueckii,core0601,198,3,,,,,not testable (<4 informative sites)
+L. plantarum,core0601,192,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0601,198,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0602,519,6,1.0,0.2,0.1976,0.8012,no
+L. plantarum,core0602,498,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0602,462,8,2.0,0.0769,0.0356,1.0,no
+L. delbrueckii,core0604,921,28,3.0,0.141,0.1959,0.0849,no
+L. plantarum,core0604,933,7,1.0,0.0,0.0508,0.6953,no
+L. rhamnosus,core0604,933,52,6.0,0.1649,0.2857,0.001,p < 0.05
+L. delbrueckii,core0605,1332,44,3.0,0.0873,0.0966,0.4116,no
+L. plantarum,core0605,1401,19,1.0,0.0,0.0299,0.5465,no
+L. rhamnosus,core0605,1344,94,7.0,0.1175,0.1617,0.001,p < 0.05
+L. delbrueckii,core0606,465,9,2.0,0.0667,0.0557,0.8521,no
+L. plantarum,core0606,513,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0606,465,9,2.0,0.0667,0.0552,0.8601,no
+L. delbrueckii,core0607,582,23,4.0,0.0366,0.0705,0.0879,no
+L. plantarum,core0607,591,15,3.0,0.0769,0.2274,0.01,p < 0.05
+L. rhamnosus,core0607,600,52,9.0,0.1489,0.1901,0.006,p < 0.05
+L. delbrueckii,core0608,819,38,5.0,0.0971,0.0846,0.8162,no
+L. plantarum,core0608,822,17,2.0,0.0,0.0802,0.04,p < 0.05
+L. rhamnosus,core0608,846,73,9.0,0.1748,0.3258,0.001,p < 0.05
+L. delbrueckii,core0610,1317,67,5.0,0.1188,0.2015,0.001,p < 0.05
+L. plantarum,core0610,1308,4,1.0,0.0,0.33,0.1758,no
+L. rhamnosus,core0610,1308,84,6.0,0.1263,0.1391,0.1668,no
+L. delbrueckii,core0611,645,111,17.0,0.0611,0.0478,0.998,no
+L. plantarum,core0611,639,13,2.0,0.0435,0.282,0.001,p < 0.05
+L. rhamnosus,core0611,636,42,7.0,0.094,0.21,0.001,p < 0.05
+L. delbrueckii,core0612,318,14,4.0,0.0217,0.0218,0.7582,no
+L. plantarum,core0612,318,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0612,315,7,2.0,0.0,0.0,1.0,no
+L. delbrueckii,core0613,654,9,1.0,0.0,0.0,1.0,no
+L. plantarum,core0613,642,7,1.0,0.1667,0.0462,1.0,no
+L. rhamnosus,core0613,642,25,4.0,0.0333,0.0428,0.4176,no
+L. delbrueckii,core0614,1215,37,3.0,0.019,0.0329,0.2897,no
+L. plantarum,core0614,1203,20,2.0,0.1622,0.1568,0.6603,no
+L. rhamnosus,core0614,1212,59,5.0,0.1179,0.2122,0.001,p < 0.05
+L. delbrueckii,core0616,435,18,4.0,0.0968,0.1035,0.5325,no
+L. plantarum,core0616,450,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0616,426,22,5.0,0.1368,0.1302,0.6953,no
+L. delbrueckii,core0617,720,17,2.0,0.0645,0.08,0.5375,no
+L. plantarum,core0617,711,5,1.0,0.25,0.3,0.6963,no
+L. rhamnosus,core0617,717,31,4.0,0.0526,0.0509,0.6553,no
+L. delbrueckii,core0620,948,64,7.0,0.019,0.06,0.001,p < 0.05
+L. plantarum,core0620,978,17,2.0,0.0323,0.2658,0.001,p < 0.05
+L. rhamnosus,core0620,975,49,5.0,0.1087,0.1711,0.001,p < 0.05
+L. delbrueckii,core0621,351,8,2.0,0.0769,0.2123,0.0769,no
+L. plantarum,core0621,342,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0621,345,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0627,1284,48,4.0,0.0549,0.0802,0.0839,no
+L. plantarum,core0627,1332,48,4.0,0.0604,0.0627,0.5145,no
+L. rhamnosus,core0627,1308,46,4.0,0.1034,0.1042,0.5814,no
+L. delbrueckii,core0628,1617,34,2.0,0.0,0.0569,0.012,p < 0.05
+L. plantarum,core0628,1668,9,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0628,1641,51,3.0,0.1973,0.2438,0.0509,no
+L. delbrueckii,core0631,1446,35,2.0,0.0,0.0134,0.3407,no
+L. plantarum,core0631,1500,24,2.0,0.0667,0.1017,0.2807,no
+L. rhamnosus,core0631,1491,70,5.0,0.1821,0.2663,0.001,p < 0.05
+L. delbrueckii,core0632,1194,20,2.0,0.0,0.0381,0.1958,no
+L. plantarum,core0632,1185,10,1.0,0.1111,0.3514,0.0999,no
+L. rhamnosus,core0632,1182,20,2.0,0.0811,0.1262,0.2298,no
+L. delbrueckii,core0633,981,32,3.0,0.0222,0.038,0.2607,no
+L. plantarum,core0633,993,11,1.0,0.1,0.056,0.9461,no
+L. rhamnosus,core0633,984,56,6.0,0.0984,0.1831,0.001,p < 0.05
+L. delbrueckii,core0639,330,11,3.0,0.0,0.0,1.0,no
+L. plantarum,core0639,306,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0639,312,10,3.0,0.0417,0.1301,0.0709,no
+L. delbrueckii,core0641,1104,42,4.0,0.1582,0.2293,0.004,p < 0.05
+L. plantarum,core0641,1107,8,1.0,0.0,0.1459,0.2428,no
+L. rhamnosus,core0641,1101,30,3.0,0.0714,0.0724,0.6084,no
+L. delbrueckii,core0642,417,15,4.0,0.06,0.0571,0.7103,no
+L. plantarum,core0642,414,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0642,426,3,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0643,849,24,3.0,0.0303,0.0611,0.1628,no
+L. plantarum,core0643,891,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0643,882,24,3.0,0.0909,0.1593,0.027,p < 0.05
+L. delbrueckii,core0645,309,11,4.0,0.0,0.0549,0.0509,no
+L. plantarum,core0645,309,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0645,309,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0647,321,3,,,,,not testable (<4 informative sites)
+L. plantarum,core0647,294,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0647,318,6,2.0,0.0,0.0,1.0,no
+L. delbrueckii,core0648,426,11,3.0,0.2593,0.2357,0.7912,no
+L. plantarum,core0648,432,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0648,432,6,1.0,0.0,0.1338,0.4076,no
+L. delbrueckii,core0649,255,6,2.0,0.0,0.0,1.0,no
+L. plantarum,core0649,267,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0649,258,2,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0650,2631,61,2.0,0.0252,0.1451,0.001,p < 0.05
+L. plantarum,core0650,2640,31,1.0,0.0,0.1809,0.002,p < 0.05
+L. rhamnosus,core0650,2643,127,5.0,0.0984,0.1248,0.007,p < 0.05
+L. delbrueckii,core0651,1359,45,3.0,0.0078,0.0203,0.2298,no
+L. plantarum,core0651,1341,10,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0651,1344,60,4.0,0.0043,0.0246,0.011,p < 0.05
+L. delbrueckii,core0652,957,40,4.0,0.06,0.0679,0.4066,no
+L. plantarum,core0652,954,8,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0652,954,51,5.0,0.1333,0.1626,0.0739,no
+L. delbrueckii,core0654,1446,46,3.0,0.0303,0.0327,0.5674,no
+L. plantarum,core0654,1482,8,1.0,0.0,0.0394,0.7243,no
+L. rhamnosus,core0654,1485,40,3.0,0.0789,0.1251,0.037,p < 0.05
+L. delbrueckii,core0655,405,18,4.0,0.0161,0.0704,0.021,p < 0.05
+L. plantarum,core0655,381,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0655,423,15,4.0,0.0,0.0,1.0,no
+L. delbrueckii,core0660,1611,40,2.0,0.039,0.0574,0.2997,no
+L. plantarum,core0660,1623,4,1.0,0.0,0.1653,0.5045,no
+L. rhamnosus,core0660,1632,53,3.0,0.0458,0.1218,0.001,p < 0.05
+L. delbrueckii,core0661,282,18,6.0,0.1034,0.0974,0.6933,no
+L. plantarum,core0661,282,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0661,279,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0664,1038,60,6.0,0.118,0.3789,0.001,p < 0.05
+L. plantarum,core0664,1035,21,2.0,0.0256,0.0987,0.0579,no
+L. rhamnosus,core0664,1020,32,3.0,0.1,0.1816,0.008,p < 0.05
+L. delbrueckii,core0665,528,13,2.0,0.1304,0.1021,0.8741,no
+L. plantarum,core0665,543,7,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0665,531,10,2.0,0.0,0.0216,0.6334,no
+L. delbrueckii,core0666,720,18,2.0,0.0303,0.0872,0.1359,no
+L. plantarum,core0666,723,6,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0666,720,22,3.0,0.0833,0.0314,1.0,no
+L. delbrueckii,core0667,747,29,4.0,0.0566,0.1012,0.031,p < 0.05
+L. plantarum,core0667,783,11,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0667,741,33,4.0,0.082,0.094,0.3576,no
+L. delbrueckii,core0668,861,25,3.0,0.058,0.0825,0.2438,no
+L. plantarum,core0668,894,17,2.0,0.0,0.0143,0.5954,no
+L. rhamnosus,core0668,855,33,4.0,0.0246,0.0607,0.02,p < 0.05
+L. delbrueckii,core0669,330,12,4.0,0.0789,0.0912,0.5065,no
+L. plantarum,core0669,345,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0669,336,6,2.0,0.0,0.0,1.0,no
+L. delbrueckii,core0671,324,10,3.0,0.0833,0.1112,0.4865,no
+L. plantarum,core0671,327,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0671,327,11,3.0,0.0,0.0,1.0,no
+L. delbrueckii,core0672,636,8,1.0,0.0,0.0381,0.7333,no
+L. plantarum,core0672,663,12,2.0,0.0,0.0,1.0,no
+L. rhamnosus,core0672,645,8,1.0,0.0,0.1051,0.3786,no
+L. delbrueckii,core0674,327,5,2.0,0.0,0.0,1.0,no
+L. plantarum,core0674,306,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0674,306,7,2.0,0.0909,0.0922,0.7692,no
+L. delbrueckii,core0676,507,26,5.0,0.0435,0.0187,0.994,no
+L. plantarum,core0676,504,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0676,510,26,5.0,0.0522,0.0957,0.018,p < 0.05
+L. delbrueckii,core0677,600,13,2.0,0.0,0.0,1.0,no
+L. plantarum,core0677,606,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0677,594,22,4.0,0.1538,0.2164,0.0519,no
+L. delbrueckii,core0678,1116,40,4.0,0.12,0.1456,0.1728,no
+L. plantarum,core0678,1170,77,7.0,0.1487,0.1822,0.014,p < 0.05
+L. rhamnosus,core0678,1095,78,7.0,0.1255,0.1797,0.001,p < 0.05
+L. delbrueckii,core0679,363,1,,,,,not testable (<4 informative sites)
+L. plantarum,core0679,366,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0679,366,10,3.0,0.1667,0.3308,0.032,p < 0.05
+L. delbrueckii,core0680,507,8,2.0,0.1538,0.1028,0.9131,no
+L. plantarum,core0680,501,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0680,504,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0683,423,2,,,,,not testable (<4 informative sites)
+L. plantarum,core0683,423,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0683,423,3,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0684,552,17,3.0,0.2,0.2512,0.2068,no
+L. plantarum,core0684,546,7,1.0,0.0,0.1008,0.4496,no
+L. rhamnosus,core0684,552,17,3.0,0.0,0.023,0.2707,no
+L. delbrueckii,core0685,168,7,4.0,0.0556,0.0477,1.0,no
+L. plantarum,core0685,183,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0685,168,0,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0686,213,8,4.0,0.0,0.0,1.0,no
+L. plantarum,core0686,216,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0686,219,3,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0690,1500,21,1.0,0.15,0.0956,0.9121,no
+L. plantarum,core0690,1488,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0690,1491,59,4.0,0.1239,0.1884,0.001,p < 0.05
+L. delbrueckii,core0691,366,7,2.0,0.0,0.0,1.0,no
+L. plantarum,core0691,387,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0691,375,19,5.0,0.3875,0.3688,0.7662,no
+L. delbrueckii,core0692,1392,44,3.0,0.0794,0.0882,0.4186,no
+L. plantarum,core0692,2601,91,3.0,0.015,0.0565,0.001,p < 0.05
+L. rhamnosus,core0692,2604,65,2.0,0.0394,0.1414,0.001,p < 0.05
+L. delbrueckii,core0696,1374,51,4.0,0.2371,0.3549,0.001,p < 0.05
+L. plantarum,core0696,1377,10,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0696,1362,86,6.0,0.1697,0.2274,0.001,p < 0.05
+L. delbrueckii,core0697,552,27,5.0,0.1083,0.1148,0.4805,no
+L. plantarum,core0697,534,9,2.0,0.4,0.4167,0.5744,no
+L. rhamnosus,core0697,537,16,3.0,0.1667,0.2399,0.0879,no
+L. delbrueckii,core0704,1476,72,5.0,0.1449,0.1684,0.0969,no
+L. plantarum,core0704,1491,11,1.0,0.1,0.0393,0.978,no
+L. rhamnosus,core0704,1512,67,4.0,0.1705,0.305,0.001,p < 0.05
+L. delbrueckii,core0707,1719,63,4.0,0.0579,0.1054,0.002,p < 0.05
+L. plantarum,core0707,1725,7,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0707,1725,91,5.0,0.1045,0.1762,0.001,p < 0.05
+L. delbrueckii,core0710,1368,33,2.0,0.0159,0.0488,0.1558,no
+L. plantarum,core0710,1383,12,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0710,1362,51,4.0,0.0876,0.1138,0.0909,no
+L. delbrueckii,core0712,912,25,3.0,0.1304,0.117,0.7562,no
+L. plantarum,core0712,930,196,21.0,0.0005,0.0005,0.7413,no
+L. rhamnosus,core0712,909,19,2.0,0.0,0.0519,0.1029,no
+L. delbrueckii,core0713,810,29,4.0,0.0849,0.1301,0.034,p < 0.05
+L. plantarum,core0713,804,128,16.0,0.0,0.0,1.0,no
+L. rhamnosus,core0713,810,6,1.0,0.0,0.0,1.0,no
+L. delbrueckii,core0722,459,14,3.0,0.0278,0.0111,1.0,no
+L. plantarum,core0722,468,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0722,471,13,3.0,0.0303,0.2168,0.002,p < 0.05
+L. delbrueckii,core0723,2367,88,4.0,0.1491,0.3372,0.001,p < 0.05
+L. plantarum,core0723,2412,16,1.0,0.0,0.0326,0.5684,no
+L. rhamnosus,core0723,2367,72,3.0,0.0619,0.1879,0.001,p < 0.05
+L. delbrueckii,core0724,231,3,,,,,not testable (<4 informative sites)
+L. plantarum,core0724,234,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0724,234,1,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0725,2070,59,3.0,0.117,0.106,0.7562,no
+L. plantarum,core0725,2103,24,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0725,2091,60,3.0,0.1667,0.2066,0.0559,no
+L. delbrueckii,core0726,1011,37,4.0,0.0145,0.0569,0.004,p < 0.05
+L. plantarum,core0726,1053,10,1.0,0.1111,0.0692,0.9091,no
+L. rhamnosus,core0726,1008,28,3.0,0.0128,0.0608,0.018,p < 0.05
+L. delbrueckii,core0727,1047,24,2.0,0.0444,0.124,0.036,p < 0.05
+L. plantarum,core0727,1020,9,1.0,0.0,0.0816,0.4805,no
+L. rhamnosus,core0727,1026,25,2.0,0.1277,0.2092,0.0629,no
+L. delbrueckii,core0728,1167,45,4.0,0.1118,0.1461,0.0709,no
+L. plantarum,core0728,1176,5,1.0,0.0,0.1988,0.3007,no
+L. rhamnosus,core0728,1206,7,1.0,0.0,0.0,1.0,no
+L. delbrueckii,core0733,915,34,4.0,0.0952,0.0621,0.983,no
+L. plantarum,core0733,906,11,1.0,0.2,0.2317,0.5714,no
+L. rhamnosus,core0733,945,21,2.0,0.0513,0.1513,0.013,p < 0.05
+L. delbrueckii,core0736,912,22,2.0,0.0488,0.1907,0.001,p < 0.05
+L. plantarum,core0736,906,8,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0736,903,43,5.0,0.13,0.2313,0.001,p < 0.05
+L. delbrueckii,core0737,912,23,3.0,0.0794,0.0945,0.4046,no
+L. plantarum,core0737,915,10,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0737,924,43,5.0,0.14,0.2322,0.001,p < 0.05
+L. delbrueckii,core0738,441,20,5.0,0.0941,0.1108,0.3287,no
+L. plantarum,core0738,453,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0738,450,27,6.0,0.0,0.0,1.0,no
+L. delbrueckii,core0740,2277,88,4.0,0.1257,0.1793,0.002,p < 0.05
+L. plantarum,core0740,2304,45,2.0,0.023,0.121,0.001,p < 0.05
+L. rhamnosus,core0740,2289,136,6.0,0.1321,0.3114,0.001,p < 0.05
+L. delbrueckii,core0750,540,29,5.0,0.1769,0.225,0.0579,no
+L. plantarum,core0750,579,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0750,600,27,4.0,0.0714,0.1573,0.001,p < 0.05
+L. delbrueckii,core0751,624,40,6.0,0.1735,0.1595,0.8062,no
+L. plantarum,core0751,636,6,1.0,0.2,0.1262,0.9421,no
+L. rhamnosus,core0751,630,7,1.0,0.1667,0.1842,0.7173,no
+L. delbrueckii,core0752,513,10,2.0,0.1765,0.1596,0.7772,no
+L. plantarum,core0752,447,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0752,648,25,4.0,0.0222,0.0164,0.8651,no
+L. delbrueckii,core0756,795,23,3.0,0.0317,0.0743,0.0929,no
+L. plantarum,core0756,801,13,2.0,0.1304,0.3837,0.007,p < 0.05
+L. rhamnosus,core0756,795,46,6.0,0.1608,0.2584,0.001,p < 0.05
+L. delbrueckii,core0757,651,18,3.0,0.1042,0.1262,0.3866,no
+L. plantarum,core0757,696,7,1.0,0.3333,0.2482,0.8901,no
+L. rhamnosus,core0757,717,10,1.0,0.0,0.13,0.2278,no
+L. delbrueckii,core0759,912,23,3.0,0.0,0.0319,0.0879,no
+L. plantarum,core0759,915,17,2.0,0.0323,0.1687,0.007,p < 0.05
+L. rhamnosus,core0759,912,38,4.0,0.0211,0.0789,0.001,p < 0.05
+L. delbrueckii,core0762,1548,42,3.0,0.0833,0.113,0.1508,no
+L. plantarum,core0762,1479,25,2.0,0.0,0.08,0.007,p < 0.05
+L. rhamnosus,core0762,1551,68,4.0,0.1412,0.2054,0.002,p < 0.05
+L. delbrueckii,core0763,1206,26,2.0,0.102,0.1202,0.4356,no
+L. plantarum,core0763,1158,40,3.0,0.0,0.0011,0.8701,no
+L. rhamnosus,core0763,1188,22,2.0,0.0976,0.1168,0.4366,no
+L. delbrueckii,core0764,684,23,3.0,0.0794,0.0783,0.6434,no
+L. plantarum,core0764,687,10,1.0,0.0,0.0644,0.4995,no
+L. rhamnosus,core0764,684,25,4.0,0.1111,0.2633,0.001,p < 0.05
+L. delbrueckii,core0766,768,14,2.0,0.0,0.0441,0.2607,no
+L. plantarum,core0766,723,6,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0766,786,23,3.0,0.0159,0.0944,0.004,p < 0.05
+L. delbrueckii,core0767,1098,21,2.0,0.1282,0.0999,0.8551,no
+L. plantarum,core0767,1098,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0767,1104,38,3.0,0.1296,0.1556,0.2058,no
+L. delbrueckii,core0768,261,12,5.0,0.1333,0.0911,1.0,no
+L. plantarum,core0768,189,1,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0768,189,3,,,,,not testable (<4 informative sites)
+L. delbrueckii,core0769,888,16,2.0,0.0345,0.0562,0.4755,no
+L. plantarum,core0769,888,7,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0769,870,36,4.0,0.2537,0.3191,0.02,p < 0.05
+L. delbrueckii,core0770,777,15,2.0,0.1111,0.1624,0.3017,no
+L. plantarum,core0770,765,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0770,765,28,4.0,0.1961,0.3059,0.004,p < 0.05
+L. delbrueckii,core0771,822,18,2.0,0.1515,0.1513,0.6234,no
+L. plantarum,core0771,849,7,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0771,825,20,2.0,0.027,0.1217,0.014,p < 0.05
+L. delbrueckii,core0773,957,22,2.0,0.0,0.0389,0.1598,no
+L. plantarum,core0773,999,13,1.0,0.1667,0.1921,0.5794,no
+L. rhamnosus,core0773,927,56,6.0,0.0444,0.0497,0.3846,no
+L. delbrueckii,core0776,735,25,3.0,0.029,0.1171,0.006,p < 0.05
+L. plantarum,core0776,744,15,2.0,0.0,0.0189,0.5564,no
+L. rhamnosus,core0776,741,101,14.0,0.2116,0.2167,0.3197,no
+L. delbrueckii,core0778,2529,62,2.0,0.0331,0.1649,0.001,p < 0.05
+L. plantarum,core0778,2532,101,4.0,0.0888,0.2061,0.001,p < 0.05
+L. rhamnosus,core0778,2532,122,5.0,0.116,0.1365,0.038,p < 0.05
+L. delbrueckii,core0780,1401,29,2.0,0.0182,0.0382,0.3397,no
+L. plantarum,core0780,1380,5,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0780,1377,55,4.0,0.1381,0.1855,0.017,p < 0.05
+L. delbrueckii,core0781,666,14,2.0,0.04,0.1839,0.013,p < 0.05
+L. plantarum,core0781,720,9,1.0,0.125,0.3018,0.1718,no
+L. rhamnosus,core0781,672,19,3.0,0.0196,0.0775,0.042,p < 0.05
+L. delbrueckii,core0792,1284,30,2.0,0.0351,0.0943,0.041,p < 0.05
+L. plantarum,core0792,1275,3,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0792,1269,35,3.0,0.0808,0.1385,0.028,p < 0.05
+L. delbrueckii,core0794,1230,59,5.0,0.0286,0.0328,0.4066,no
+L. plantarum,core0794,1212,8,1.0,0.1429,0.109,0.8881,no
+L. rhamnosus,core0794,1215,35,3.0,0.0505,0.1368,0.003,p < 0.05
+L. delbrueckii,core0801,1458,96,7.0,0.0839,0.3029,0.001,p < 0.05
+L. plantarum,core0801,1434,15,1.0,0.0714,0.1149,0.4845,no
+L. rhamnosus,core0801,1407,48,3.0,0.0145,0.0622,0.004,p < 0.05
+L. delbrueckii,core0802,744,12,2.0,0.0952,0.1664,0.2488,no
+L. plantarum,core0802,732,4,1.0,0.0,0.0,1.0,no
+L. rhamnosus,core0802,738,23,3.0,0.0,0.0,1.0,no
+L. delbrueckii,core0803,1308,132,10.0,0.0711,0.2303,0.001,p < 0.05
+L. plantarum,core0803,1305,7,1.0,0.3333,0.7668,0.021,p < 0.05
+L. rhamnosus,core0803,1455,47,3.0,0.1407,0.1628,0.2308,no
+L. delbrueckii,core0808,1383,32,2.0,0.082,0.1187,0.1878,no
+L. plantarum,core0808,1389,51,4.0,0.0103,0.0123,0.5914,no
+L. rhamnosus,core0808,1386,93,7.0,0.1685,0.2213,0.001,p < 0.05
+L. delbrueckii,core0809,867,16,2.0,0.1379,0.0916,0.953,no
+L. plantarum,core0809,831,2,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0809,861,30,3.0,0.1429,0.1287,0.7802,no
+L. delbrueckii,core0810,363,10,3.0,0.0,0.0,1.0,no
+L. plantarum,core0810,342,0,,,,,not testable (<4 informative sites)
+L. rhamnosus,core0810,354,4,1.0,0.0,0.0,1.0,no

@@ -1,0 +1,4 @@
+species,genomes,median_truncated_pct,q1,q3,median_truncated_genes,median_contig_end,median_absent
+L. delbrueckii,29,1.105,0.83,1.25,8.0,2.0,13.0
+L. plantarum,29,0.274,0.137,0.412,2.0,0.0,6.0
+L. rhamnosus,29,0.414,0.138,0.696,3.0,1.0,8.0

@@ -1,0 +1,7 @@
+gene_set,species,genes,testable,p_below_0_05,percent_of_testable,median_length_bp
+DNA repair,L. delbrueckii,10,10,3,30.0,1347.0
+DNA repair,L. plantarum,10,10,4,40.0,1350.0
+DNA repair,L. rhamnosus,10,10,7,70.0,1372.5
+background,L. delbrueckii,418,402,63,15.7,772.5
+background,L. plantarum,418,288,41,14.2,771.0
+background,L. rhamnosus,418,369,172,46.6,759.0

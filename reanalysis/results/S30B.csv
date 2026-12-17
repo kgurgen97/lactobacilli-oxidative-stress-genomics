@@ -1,0 +1,10 @@
+estimate,comparison,genes_first_higher,p,p_holm
+M0 (one ratio),L. delbrueckii vs L. rhamnosus,10,0.002,0.0059
+M0 (one ratio),L. delbrueckii vs L. plantarum,7,0.2324,0.2324
+M0 (one ratio),L. plantarum vs L. rhamnosus,9,0.0137,0.0273
+"two-ratio model, internal branches",L. delbrueckii vs L. rhamnosus,10,0.002,0.0059
+"two-ratio model, internal branches",L. delbrueckii vs L. plantarum,10,0.002,0.0059
+"two-ratio model, internal branches",L. plantarum vs L. rhamnosus,5,0.7695,0.7695
+"M0, focal genome excluded",L. delbrueckii vs L. rhamnosus,10,0.002,0.0059
+"M0, focal genome excluded",L. delbrueckii vs L. plantarum,7,0.1309,0.1309
+"M0, focal genome excluded",L. plantarum vs L. rhamnosus,9,0.0195,0.0391

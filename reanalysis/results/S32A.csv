@@ -1,0 +1,5 @@
+species,genome,protein,length_aa,PsaA_His67,PsaA_His139,PsaA_Glu205,PsaA_Asp280,max_His_in_25aa_window
+L. delbrueckii,ATCC 11842,GCF_000056065.1|NC_008054.1|572712-573593|-1,293,H,H,E,gap (unaligned),1
+L. delbrueckii,IAHAHI,IAHAHI|VRTP01000001.1|297438-298319|-1,293,H,H,E,gap (unaligned),1
+L. rhamnosus,Vahe,Vahe|VRTQ01000004.1|89931-90872|-1,313,H,H,E,D,2
+L. plantarum,ZPZ,ZPZ|VRTR01000008.1|68587-69528|-1,313,H,H,E,D,2

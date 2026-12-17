@@ -1,0 +1,7 @@
+gene_set,comparison,n_genes,median_lactis_group,median_other,lactis_group_higher_pct,wilcoxon_p
+DNA repair,delbrueckii lactis group vs L. plantarum,10,0.1146,0.0289,100.0,2.0e-03
+DNA repair,delbrueckii lactis group vs L. rhamnosus,10,0.1146,0.0218,100.0,2.0e-03
+DNA repair,delbrueckii lactis group vs full delbrueckii cohort,10,0.1146,0.1281,30.0,1.6e-01
+background,delbrueckii lactis group vs L. plantarum,386,0.1145,0.0366,81.3472,1.9e-39
+background,delbrueckii lactis group vs L. rhamnosus,399,0.1174,0.0225,89.7243,6.1e-56
+background,delbrueckii lactis group vs full delbrueckii cohort,404,0.1145,0.1396,36.3861,7.3e-10

@@ -1,0 +1,10 @@
+analysis,comparison,genes_first_higher,p,p_holm
+pairs with dS = 0 retained,L. delbrueckii vs L. rhamnosus,10,0.002,0.0059
+pairs with dS = 0 retained,L. delbrueckii vs L. plantarum,10,0.002,0.0059
+pairs with dS = 0 retained,L. plantarum vs L. rhamnosus,7,0.1602,0.1602
+reconstructed primary (dS > 0),L. delbrueckii vs L. rhamnosus,10,0.002,0.0059
+reconstructed primary (dS > 0),L. delbrueckii vs L. plantarum,10,0.002,0.0059
+reconstructed primary (dS > 0),L. plantarum vs L. rhamnosus,7,0.375,0.375
+focal genome excluded,L. delbrueckii vs L. rhamnosus,10,0.002,0.0059
+focal genome excluded,L. delbrueckii vs L. plantarum,10,0.002,0.0059
+focal genome excluded,L. plantarum vs L. rhamnosus,7,0.2754,0.2754

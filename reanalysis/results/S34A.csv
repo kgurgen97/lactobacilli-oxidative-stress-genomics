@@ -1,0 +1,31 @@
+species,gene,length,n_informative,k,phi,phi_perm_mean,p,recombination_signal
+L. delbrueckii,ligA,2013,63,3.0,0.0164,0.063,0.001,p < 0.05
+L. delbrueckii,mutS,2568,75,3.0,0.0822,0.0877,0.4446,no
+L. delbrueckii,recN,1686,44,3.0,0.0238,0.0278,0.5145,no
+L. delbrueckii,recO,747,28,4.0,0.0196,0.0856,0.001,p < 0.05
+L. delbrueckii,recR,597,15,3.0,0.1795,0.1313,0.9211,no
+L. delbrueckii,ruvA,591,12,2.0,0.0476,0.1201,0.1608,no
+L. delbrueckii,ruvB,1008,23,2.0,0.1163,0.1127,0.6633,no
+L. delbrueckii,ssb,576,10,2.0,0.0588,0.0917,0.4565,no
+L. delbrueckii,uvrA,2856,88,3.0,0.0388,0.0837,0.001,p < 0.05
+L. delbrueckii,uvrB,2040,39,2.0,0.0267,0.0596,0.1289,no
+L. plantarum,ligA,2037,13,1.0,0.0833,0.1012,0.6484,no
+L. plantarum,mutS,2688,14,1.0,0.0,0.183,0.024,p < 0.05
+L. plantarum,recN,1692,39,2.0,0.0267,0.3036,0.001,p < 0.05
+L. plantarum,recO,786,8,1.0,0.0,0.0363,0.7463,no
+L. plantarum,recR,597,12,2.0,0.0,0.1033,0.046,p < 0.05
+L. plantarum,ruvA,609,4,1.0,0.0,0.0,1.0,no
+L. plantarum,ruvB,1008,11,1.0,0.0,0.0907,0.3087,no
+L. plantarum,ssb,600,6,1.0,0.0,0.0,1.0,no
+L. plantarum,uvrA,2853,35,1.0,0.0,0.0763,0.037,p < 0.05
+L. plantarum,uvrB,2001,22,1.0,0.1905,0.3366,0.0509,no
+L. rhamnosus,ligA,2022,71,4.0,0.0839,0.1801,0.001,p < 0.05
+L. rhamnosus,mutS,2580,118,5.0,0.167,0.2957,0.001,p < 0.05
+L. rhamnosus,recN,1701,76,4.0,0.1599,0.2212,0.002,p < 0.05
+L. rhamnosus,recO,813,43,5.0,0.065,0.1171,0.002,p < 0.05
+L. rhamnosus,recR,597,7,1.0,0.1667,0.2283,0.5854,no
+L. rhamnosus,ruvA,594,10,2.0,0.3529,0.2475,0.97,no
+L. rhamnosus,ruvB,1044,37,4.0,0.2029,0.2954,0.005,p < 0.05
+L. rhamnosus,ssb,588,19,3.0,0.1373,0.1875,0.1459,no
+L. rhamnosus,uvrA,2892,149,5.0,0.111,0.209,0.001,p < 0.05
+L. rhamnosus,uvrB,2013,78,4.0,0.2252,0.2806,0.003,p < 0.05

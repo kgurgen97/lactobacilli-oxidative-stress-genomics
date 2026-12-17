@@ -1,0 +1,4 @@
+comparison,n_background,n_background_log_ratio,background_first_higher_pct,background_median_ratio,background_wilcoxon_p,repair_first_higher,repair_median_ratio,repair_vs_background_ratio_mannwhitney_p,repair_vs_background_ratio_resampling_p
+L. delbrueckii vs L. plantarum,396,333,87.3737,3.1805,4.0e-49,10/10,4.806,0.0702,0.31
+L. delbrueckii vs L. rhamnosus,412,343,93.2039,4.8468,6.8e-63,10/10,5.8811,0.2292,0.6705
+L. plantarum vs L. rhamnosus,392,301,61.7347,1.6479,3.3e-11,7/10,1.4759,0.8399,0.7789

@@ -1,0 +1,91 @@
+species,gene,analysis,n_sequences,omega,boot_median,ci_lo,ci_hi,n_valid_pairs,n_dS0_pairs,published_primary_omega
+L. rhamnosus,ligA,reconstructed primary (dS > 0),31,0.0257,0.0258,0.0224,0.0295,366,99,0.0257
+L. rhamnosus,ligA,pairs with dS = 0 retained,31,0.0257,0.0258,0.0224,0.0295,465,99,
+L. rhamnosus,ligA,focal genome excluded,30,0.0264,0.0264,0.0231,0.0303,340,95,
+L. rhamnosus,mutS,reconstructed primary (dS > 0),31,0.0022,0.0022,0.0009,0.0036,405,60,0.0022
+L. rhamnosus,mutS,pairs with dS = 0 retained,31,0.0023,0.0022,0.0009,0.0036,465,60,
+L. rhamnosus,mutS,focal genome excluded,30,0.0023,0.0023,0.0009,0.0036,379,56,
+L. rhamnosus,recN,reconstructed primary (dS > 0),31,0.0289,0.0291,0.024,0.0348,402,63,0.0289
+L. rhamnosus,recN,pairs with dS = 0 retained,31,0.0289,0.0291,0.024,0.0348,465,63,
+L. rhamnosus,recN,focal genome excluded,30,0.0289,0.029,0.0241,0.0347,376,59,
+L. rhamnosus,recO,reconstructed primary (dS > 0),31,0.0738,0.0737,0.0602,0.0903,371,94,0.0738
+L. rhamnosus,recO,pairs with dS = 0 retained,31,0.075,0.075,0.0609,0.0919,465,94,
+L. rhamnosus,recO,focal genome excluded,30,0.0733,0.073,0.0587,0.0904,345,90,
+L. rhamnosus,recR,reconstructed primary (dS > 0),31,0.0425,0.0431,0.0143,0.085,312,153,0.0425
+L. rhamnosus,recR,pairs with dS = 0 retained,31,0.0425,0.0431,0.0143,0.085,465,153,
+L. rhamnosus,recR,focal genome excluded,30,0.0368,0.0368,0.0094,0.0783,286,149,
+L. rhamnosus,ruvA,reconstructed primary (dS > 0),31,0.0058,0.0057,0.0,0.0181,346,119,0.0058
+L. rhamnosus,ruvA,pairs with dS = 0 retained,31,0.0058,0.0057,0.0,0.0181,465,119,
+L. rhamnosus,ruvA,focal genome excluded,30,0.006,0.0058,0.0,0.0188,320,115,
+L. rhamnosus,ruvB,reconstructed primary (dS > 0),31,0.0062,0.0061,0.0034,0.0092,346,119,0.0062
+L. rhamnosus,ruvB,pairs with dS = 0 retained,31,0.0062,0.0061,0.0034,0.0092,465,119,
+L. rhamnosus,ruvB,focal genome excluded,30,0.0057,0.0056,0.0028,0.0087,320,115,
+L. rhamnosus,ssb,reconstructed primary (dS > 0),31,0.0389,0.0387,0.0295,0.0511,363,102,0.063
+L. rhamnosus,ssb,pairs with dS = 0 retained,31,0.039,0.0388,0.0297,0.0513,465,102,
+L. rhamnosus,ssb,focal genome excluded,30,0.0402,0.04,0.0302,0.0526,337,98,
+L. rhamnosus,uvrA,reconstructed primary (dS > 0),31,0.0178,0.0179,0.0146,0.0211,367,98,0.0178
+L. rhamnosus,uvrA,pairs with dS = 0 retained,31,0.0178,0.0179,0.0146,0.0211,465,98,
+L. rhamnosus,uvrA,focal genome excluded,30,0.0174,0.0174,0.0141,0.0208,341,94,
+L. rhamnosus,uvrB,reconstructed primary (dS > 0),31,0.003,0.003,0.0008,0.0058,372,93,0.003
+L. rhamnosus,uvrB,pairs with dS = 0 retained,31,0.0035,0.0034,0.0009,0.0075,465,93,
+L. rhamnosus,uvrB,focal genome excluded,30,0.0031,0.0031,0.0009,0.0058,346,89,
+L. delbrueckii,ligA,reconstructed primary (dS > 0),31,0.1137,0.1138,0.1041,0.1254,449,16,0.1137
+L. delbrueckii,ligA,pairs with dS = 0 retained,31,0.1143,0.1144,0.1047,0.1262,465,16,
+L. delbrueckii,ligA,focal genome excluded,30,0.1157,0.1157,0.106,0.1275,419,16,
+L. delbrueckii,mutS,reconstructed primary (dS > 0),31,0.0849,0.0848,0.0714,0.0996,457,8,0.0849
+L. delbrueckii,mutS,pairs with dS = 0 retained,31,0.0851,0.0851,0.0714,0.0998,465,8,
+L. delbrueckii,mutS,focal genome excluded,30,0.0848,0.0846,0.0701,0.1003,427,8,
+L. delbrueckii,recN,reconstructed primary (dS > 0),31,0.1636,0.1645,0.1239,0.2051,450,15,0.1636
+L. delbrueckii,recN,pairs with dS = 0 retained,31,0.1636,0.1645,0.1239,0.2051,465,15,
+L. delbrueckii,recN,focal genome excluded,30,0.1612,0.1615,0.1194,0.202,420,15,
+L. delbrueckii,recO,reconstructed primary (dS > 0),31,0.1968,0.198,0.1557,0.2431,449,16,0.1968
+L. delbrueckii,recO,pairs with dS = 0 retained,31,0.1968,0.198,0.1557,0.2431,465,16,
+L. delbrueckii,recO,focal genome excluded,30,0.195,0.1956,0.1563,0.2423,419,16,
+L. delbrueckii,recR,reconstructed primary (dS > 0),31,0.0833,0.0834,0.06,0.1048,440,25,0.0833
+L. delbrueckii,recR,pairs with dS = 0 retained,31,0.0845,0.0845,0.0608,0.1059,465,25,
+L. delbrueckii,recR,focal genome excluded,30,0.08,0.0803,0.0578,0.1029,410,25,
+L. delbrueckii,ruvA,reconstructed primary (dS > 0),31,0.1915,0.1913,0.1375,0.2592,339,126,0.1915
+L. delbrueckii,ruvA,pairs with dS = 0 retained,31,0.2153,0.2152,0.1563,0.3055,465,126,
+L. delbrueckii,ruvA,focal genome excluded,30,0.1818,0.1813,0.1287,0.2489,311,124,
+L. delbrueckii,ruvB,reconstructed primary (dS > 0),31,0.1171,0.1174,0.0813,0.1598,445,20,0.1171
+L. delbrueckii,ruvB,pairs with dS = 0 retained,31,0.1178,0.1179,0.0814,0.1614,465,20,
+L. delbrueckii,ruvB,focal genome excluded,30,0.1194,0.1192,0.0815,0.1592,417,18,
+L. delbrueckii,ssb,reconstructed primary (dS > 0),31,0.1391,0.1383,0.0898,0.1959,420,45,0.1396
+L. delbrueckii,ssb,pairs with dS = 0 retained,31,0.1432,0.1424,0.0918,0.2055,465,45,
+L. delbrueckii,ssb,focal genome excluded,30,0.1393,0.139,0.086,0.1977,395,40,
+L. delbrueckii,uvrA,reconstructed primary (dS > 0),31,0.1089,0.1085,0.0953,0.1242,454,11,0.1087
+L. delbrueckii,uvrA,pairs with dS = 0 retained,31,0.1089,0.1085,0.0953,0.1242,465,11,
+L. delbrueckii,uvrA,focal genome excluded,30,0.1092,0.1086,0.0942,0.1251,424,11,
+L. delbrueckii,uvrB,reconstructed primary (dS > 0),31,0.1412,0.1406,0.0964,0.1846,454,11,0.1558
+L. delbrueckii,uvrB,pairs with dS = 0 retained,31,0.1415,0.1411,0.0968,0.1848,465,11,
+L. delbrueckii,uvrB,focal genome excluded,30,0.1353,0.1355,0.0889,0.1828,424,11,
+L. plantarum,ligA,reconstructed primary (dS > 0),31,0.0314,0.0308,0.0092,0.0796,278,187,0.0314
+L. plantarum,ligA,pairs with dS = 0 retained,31,0.0391,0.0386,0.0134,0.1048,465,187,
+L. plantarum,ligA,focal genome excluded,30,0.0282,0.0269,0.0052,0.0857,248,187,
+L. plantarum,mutS,reconstructed primary (dS > 0),31,0.0281,0.0279,0.0106,0.0495,400,65,0.0308
+L. plantarum,mutS,pairs with dS = 0 retained,31,0.0303,0.03,0.0115,0.0523,465,65,
+L. plantarum,mutS,focal genome excluded,30,0.0275,0.0272,0.0112,0.0468,384,51,
+L. plantarum,recN,reconstructed primary (dS > 0),31,0.0298,0.0297,0.0254,0.034,412,53,0.0298
+L. plantarum,recN,pairs with dS = 0 retained,31,0.0302,0.0301,0.0254,0.035,465,53,
+L. plantarum,recN,focal genome excluded,30,0.0305,0.0305,0.0257,0.0347,382,53,
+L. plantarum,recO,reconstructed primary (dS > 0),31,0.0627,0.0635,0.0324,0.1016,393,72,0.0627
+L. plantarum,recO,pairs with dS = 0 retained,31,0.0741,0.0749,0.039,0.1233,465,72,
+L. plantarum,recO,focal genome excluded,30,0.0639,0.0647,0.0328,0.1027,370,65,
+L. plantarum,recR,reconstructed primary (dS > 0),31,0.0,0.0,0.0,0.0,420,45,0.0
+L. plantarum,recR,pairs with dS = 0 retained,31,0.0,0.0,0.0,0.0,465,45,
+L. plantarum,recR,focal genome excluded,30,0.0,0.0,0.0,0.0,396,39,
+L. plantarum,ruvA,reconstructed primary (dS > 0),31,0.0456,0.0437,0.0,0.1054,286,179,0.0456
+L. plantarum,ruvA,pairs with dS = 0 retained,31,0.0636,0.0614,0.0,0.1475,465,179,
+L. plantarum,ruvA,focal genome excluded,30,0.0487,0.0484,0.0,0.1159,260,175,
+L. plantarum,ruvB,reconstructed primary (dS > 0),31,0.019,0.018,0.0,0.0383,370,95,0.061
+L. plantarum,ruvB,pairs with dS = 0 retained,31,0.0222,0.0212,0.0,0.0456,465,95,
+L. plantarum,ruvB,focal genome excluded,30,0.0194,0.0187,0.0,0.038,343,92,
+L. plantarum,ssb,reconstructed primary (dS > 0),31,0.0694,0.0683,0.0357,0.0902,224,241,0.078
+L. plantarum,ssb,pairs with dS = 0 retained,31,0.0817,0.0797,0.0436,0.136,465,241,
+L. plantarum,ssb,focal genome excluded,30,0.064,0.0639,0.0294,0.0824,215,220,
+L. plantarum,uvrA,reconstructed primary (dS > 0),31,0.0147,0.0144,0.004,0.0263,411,54,0.0145
+L. plantarum,uvrA,pairs with dS = 0 retained,31,0.0152,0.015,0.0044,0.0271,465,54,
+L. plantarum,uvrA,focal genome excluded,30,0.0158,0.0157,0.0045,0.028,384,51,
+L. plantarum,uvrB,reconstructed primary (dS > 0),31,0.006,0.0059,0.0,0.0134,443,22,0.006
+L. plantarum,uvrB,pairs with dS = 0 retained,31,0.006,0.0059,0.0,0.0134,465,22,
+L. plantarum,uvrB,focal genome excluded,30,0.0064,0.0064,0.0,0.0141,413,22,

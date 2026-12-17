@@ -1,14 +1,15 @@
 # Comparative genomics of oxidative-stress and DNA-repair repertoires in three probiotic lactobacilli
 
-Analysis code and derived data for the manuscript *"Comparative Genomics of
-Oxidative-Stress and DNA-Repair Repertoires in Three Probiotic Lactobacilli
-Reveals Species-Level Organization and Elevated DNA-Repair dN/dS in
+Analysis code and derived data for the manuscript *"Comparative genomics of
+oxidative-stress adaptation and DNA repair in three probiotic lactobacilli
+reveals species-level organization and genome-wide elevation of dN/dS in
 Lactobacillus delbrueckii"* (G. Karapetyan, A. Pepoyan; Armenian National
 Agrarian University).
 
 The repository contains one notebook that runs the whole analysis end to end
 from three focal genome assemblies, together with the tables and figures it
-produces.
+produces. Scripts for the later robustness checks (Supplementary Tables S28 to
+S36 and Figure 6) are in `reanalysis/`, with their own README.
 
 ---
 
@@ -39,7 +40,9 @@ a single Prokka version and parameter set, and then evaluates:
 
 Two results drive the paper: the focal strains fall inside their conspecific
 prevalence pattern at every evaluable target, and *L. delbrueckii* shows a
-consistently higher ω across all ten shared DNA-repair genes.
+consistently higher ω across all ten shared DNA-repair genes. The scripts in
+`reanalysis/` show that the same excess is found across 418 single-copy core
+genes, so it is genome-wide rather than specific to DNA repair.
 
 ---
 
@@ -48,6 +51,7 @@ consistently higher ω across all ten shared DNA-repair genes.
 ```
 .
 ├── paper1_publication_v4_5.ipynb         # the complete analysis
+├── reanalysis/                           # robustness checks, Tables S28 to S36
 ├── genomes/                              # three focal assemblies (see below)
 │   ├── Vahe_VRTQ01.fasta
 │   ├── IAHAHI_VRTP01.fasta
@@ -114,7 +118,7 @@ traced back to the exact inputs that generated it.
 ## Notebook map
 
 Sections are labelled by module. The numbering carries over from the analysis
-history and is not gapless — M6 and M7 do not exist, and the M8 series was
+history and is not gapless: M6 and M7 do not exist, and the M8 series was
 added later in response to review; the order in the notebook is the execution
 order.
 
@@ -150,6 +154,12 @@ order.
 | S17 | Within-species oxidative-defence dN/dS |
 | S18–S20 | Dereplicated dN/dS, paired tests, robustness audit |
 | S21–S22 | *L. delbrueckii* nearest-reference and subspecies composition |
+| S23–S26 | Primary DNA-repair dN/dS, family screen, per-genome panel calls, focal ANI |
+| S27 | Software versions |
+| S28–S36 | Robustness checks from `reanalysis/` (see its README) |
+
+The glutathione calls for *L. plantarum* were corrected after the notebook run;
+the corrected panel tables are in `reanalysis/corrected_panel_tables/`.
 
 ---
 
@@ -200,4 +210,4 @@ repository is available from Zenodo; the DOI is given in the paper.
 
 ## Licence
 
-MIT — see `LICENSE`.
+MIT, see `LICENSE`.

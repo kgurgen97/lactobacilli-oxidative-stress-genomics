@@ -1,0 +1,4 @@
+species,n_background,background_median,background_q1,background_q3,background_mean_dS,repair_median,repair_genes_above_bg_median,repair_median_percentile,mannwhitney_p
+L. delbrueckii,418,0.1396,0.089,0.2033,0.0281,0.1281,4,44.8565,0.7454
+L. plantarum,396,0.0364,0.0108,0.077,0.0164,0.0289,3,44.4444,0.3914
+L. rhamnosus,412,0.0222,0.005,0.049,0.0613,0.0218,5,49.2718,0.7553

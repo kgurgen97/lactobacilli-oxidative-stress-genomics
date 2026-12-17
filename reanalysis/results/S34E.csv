@@ -1,0 +1,3 @@
+scenario,n_alignments,n_sequences,length_bp,theta,significant_p_below_0_05,fraction
+clonal,100,31,1200,0.02,3,0.03
+"recombinant, 4 segments",100,31,1200,0.02,100,1.0
