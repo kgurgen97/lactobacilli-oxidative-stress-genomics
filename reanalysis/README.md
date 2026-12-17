@@ -42,14 +42,16 @@ Run each script from the repository root, for example `python reanalysis/an/orth
 | 1 | `call.py g93 cds` (run inside `reanalysis/`) | Pyrodigal proteins and coding sequences |
 | 2 | `orth.py` | orthologue groups of the ten DNA-repair genes |
 | 3 | `dnds.py`, `summ.py` | pairwise NG86 sensitivity analyses (Table S29) |
-| 4 | `m0_run.py`, `m2_run.py` (`codon.py` holds the model) | GY94 codon models (Table S30) |
-| 5 | `sim_test.py`, `sim_test2.py` | recovery of known ω from simulated alignments (Table S30C) |
-| 6 | `panel_uniprot.py` | panel screen with reviewed queries (Table S31) |
-| 7 | `core.py`, `bg_dnds.py`, `bg_compare.py`, `bg_tables.py` | background core genes (Table S33) |
-| 8 | `phi.py`, `phi_run.py bg`, `phi_sim.py` | PHI recombination test (Table S34) |
-| 9 | `subsp.py` | ω within the subsp. *lactis* group (Table S35) |
-| 10 | `decay.py`, `extra_tables.py` | truncation of conserved genes (Tables S35, S36) |
-| 11 | `fig_robust.py figures` | Figure 6 |
+| 4 | `m0_run.py`, `m2_run.py` (`codon.py` holds the model) | GY94 codon models |
+| 5 | `sim_test.py`, `sim_test2.py` | recovery of known ω on a stretched tree (Table S30C) |
+| 6 | `sim_real.py` | simulation on the real trees and refits from three starts (Tables S30D, S30E) |
+| 7 | `refit_best.py`, `s30_tables.py` | refit of *L. delbrueckii* uvrA, the one local optimum; Tables S30A, S30B |
+| 8 | `panel_uniprot.py`, `partial_loci.py` | panel screen with reviewed queries and locus check of partial hits (Table S31) |
+| 9 | `core.py`, `bg_dnds.py`, `bg_compare.py`, `bg_tables.py` | background core genes (Table S33) |
+| 10 | `phi.py`, `phi_run.py bg`, `phi_sim.py` | PHI recombination test (Table S34) |
+| 11 | `subsp.py` | ω within the subsp. *lactis* group (Table S35) |
+| 12 | `decay.py`, `extra_tables.py` | truncation of conserved genes (Tables S35, S36) |
+| 13 | `fig_robust.py figures` | Figure 6 |
 
 Requirements: Python 3.9 or later, pyrodigal 3.7.1, pyhmmer 0.12.3,
 pyfamsa 0.7.0, Biopython 1.85, NumPy 2.0.2, SciPy 1.13.1, pandas and
@@ -66,9 +68,13 @@ hour on a laptop.
   than in *L. plantarum*, whose recent branches carry extra nonsynonymous change.
 - Across 418 single-copy core genes, median ω is 0.140 in *L. delbrueckii*,
   0.036 in *L. plantarum* and 0.022 in *L. rhamnosus*. The DNA-repair genes sit
-  in the middle of each species' background, so the elevated ω is genome-wide.
+  in the middle of each species' background, so the elevated ω is genome-wide
+  rather than specific to DNA repair.
 - The difference persists among genes without a recombination signal and within
   the 18 genomes nearest to subsp. *lactis*.
+- On simulated alignments with the real trees, the codon model shows no systematic
+  bias (median estimated/true ω 0.91 to 1.00). The terminal/internal test is
+  somewhat liberal on the short *L. plantarum* branches (4 of 30 significant at 5%).
 - Conserved genes are truncated about three times as often in *L. delbrueckii*
   reference genomes (median 1.1%, against 0.3% and 0.4%).
 
@@ -81,3 +87,10 @@ genomes (99.3% identity to UniProt Q88UW5 in ZPZ). The tables in
 `corrected_panel_tables/` replace the corresponding notebook outputs for this
 target; ZPZ now carries 11 of 13 targets instead of 10. All other calls are
 unchanged.
+
+Two further notes on the panel tables. The Nox target is called from NADH oxidase
+annotations and does not separate water-forming from peroxide-forming enzymes; the
+label in `corrected_panel_tables/` says so. Catalase is scored from gene sequence: in
+five *L. plantarum* reference genomes the locus is complete but carries a premature
+stop codon (Table S31D), so these genomes have the gene but probably not an intact
+enzyme. ZPZ carries an intact copy.

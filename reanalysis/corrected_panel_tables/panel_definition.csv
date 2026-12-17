@@ -6,7 +6,7 @@ strict13,Fur,fur,single,"Strict Fur, excluding Zur-like generic calls"
 strict13,Rex,rex,single,NADH/NAD+ redox regulator
 strict13,Spx,spx,single,Spx; competitive sequence call remains provisional
 strict13,SOD,sod,single,Canonical Mn/Fe superoxide dismutase
-strict13,Nox,noxE,single,Water-forming NADH oxidase; generic ndh excluded
+strict13,Nox,noxE,single,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,Glutathione_system,gshF;gshAB;gshA;gshB,gsh,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,Thioredoxin_system,trxA;trxB,all,trxA AND trxB
 strict13,RecA,recA,single,RecA
@@ -18,7 +18,7 @@ module14_recommended,Catalase,catalase,single,Catalase
 module14_recommended,Rex,rex,single,NADH/NAD+ redox regulator
 module14_recommended,Spx,spx,single,Spx; competitive sequence call remains provisional
 module14_recommended,SOD,sod,single,Canonical Mn/Fe superoxide dismutase
-module14_recommended,Nox,noxE,single,Water-forming NADH oxidase; generic ndh excluded
+module14_recommended,Nox,noxE,single,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 module14_recommended,Glutathione_system,gshF;gshAB;gshA;gshB,gsh,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 module14_recommended,Thioredoxin_system,trxA;trxB,all,trxA AND trxB
 module14_recommended,RecA,recA,single,RecA

@@ -6,7 +6,7 @@ strict13,L. rhamnosus,GCF_000743075.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_000743075.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_000743075.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_000743075.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_000743075.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_000743075.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_000743075.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_000743075.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_000743075.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -19,7 +19,7 @@ strict13,L. rhamnosus,GCF_000801045.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_000801045.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_000801045.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_000801045.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_000801045.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_000801045.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_000801045.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_000801045.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_000801045.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -32,7 +32,7 @@ strict13,L. rhamnosus,GCF_000814485.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_000814485.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_000814485.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_000814485.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_000814485.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_000814485.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_000814485.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_000814485.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_000814485.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -45,7 +45,7 @@ strict13,L. rhamnosus,GCF_000932035.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_000932035.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_000932035.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_000932035.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_000932035.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_000932035.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_000932035.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_000932035.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_000932035.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -58,7 +58,7 @@ strict13,L. rhamnosus,GCF_001005625.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001005625.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001005625.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001005625.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001005625.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001005625.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001005625.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001005625.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001005625.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -71,7 +71,7 @@ strict13,L. rhamnosus,GCF_001044025.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001044025.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001044025.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001044025.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001044025.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001044025.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001044025.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001044025.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001044025.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -84,7 +84,7 @@ strict13,L. rhamnosus,GCF_001044415.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001044415.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001044415.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001044415.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001044415.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001044415.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001044415.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001044415.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001044415.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -97,7 +97,7 @@ strict13,L. rhamnosus,GCF_001062885.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001062885.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001062885.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001062885.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001062885.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001062885.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001062885.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001062885.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001062885.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -110,7 +110,7 @@ strict13,L. rhamnosus,GCF_001062955.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001062955.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001062955.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001062955.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001062955.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001062955.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001062955.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001062955.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001062955.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -123,7 +123,7 @@ strict13,L. rhamnosus,GCF_001063655.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001063655.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001063655.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001063655.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001063655.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001063655.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001063655.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001063655.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001063655.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -136,7 +136,7 @@ strict13,L. rhamnosus,GCF_001064515.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001064515.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001064515.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001064515.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001064515.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001064515.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001064515.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001064515.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001064515.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -149,7 +149,7 @@ strict13,L. rhamnosus,GCF_001064785.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001064785.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001064785.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001064785.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001064785.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001064785.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001064785.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001064785.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001064785.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -162,7 +162,7 @@ strict13,L. rhamnosus,GCF_001065365.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001065365.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001065365.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001065365.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001065365.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001065365.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001065365.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001065365.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001065365.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -175,7 +175,7 @@ strict13,L. rhamnosus,GCF_001066715.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001066715.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001066715.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001066715.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001066715.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001066715.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001066715.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001066715.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001066715.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -188,7 +188,7 @@ strict13,L. rhamnosus,GCF_001066975.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001066975.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001066975.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001066975.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001066975.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001066975.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001066975.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001066975.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001066975.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -201,7 +201,7 @@ strict13,L. rhamnosus,GCF_001067025.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001067025.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001067025.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001067025.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001067025.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001067025.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001067025.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001067025.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001067025.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -214,7 +214,7 @@ strict13,L. rhamnosus,GCF_001067215.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001067215.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001067215.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001067215.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001067215.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001067215.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001067215.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001067215.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001067215.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -227,7 +227,7 @@ strict13,L. rhamnosus,GCF_001067335.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001067335.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001067335.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001067335.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001067335.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001067335.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001067335.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001067335.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001067335.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -240,7 +240,7 @@ strict13,L. rhamnosus,GCF_001067625.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001067625.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001067625.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001067625.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001067625.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001067625.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001067625.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001067625.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001067625.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -253,7 +253,7 @@ strict13,L. rhamnosus,GCF_001067885.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001067885.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001067885.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001067885.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001067885.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001067885.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001067885.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001067885.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001067885.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -266,7 +266,7 @@ strict13,L. rhamnosus,GCF_001068015.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001068015.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001068015.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001068015.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001068015.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001068015.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001068015.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001068015.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001068015.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -279,7 +279,7 @@ strict13,L. rhamnosus,GCF_001068045.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001068045.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001068045.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001068045.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001068045.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001068045.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001068045.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001068045.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001068045.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -292,7 +292,7 @@ strict13,L. rhamnosus,GCF_001068195.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001068195.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001068195.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001068195.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001068195.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001068195.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001068195.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001068195.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001068195.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -305,7 +305,7 @@ strict13,L. rhamnosus,GCF_001068215.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001068215.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001068215.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001068215.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001068215.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001068215.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001068215.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001068215.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001068215.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -318,7 +318,7 @@ strict13,L. rhamnosus,GCF_001368735.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001368735.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001368735.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001368735.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001368735.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001368735.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001368735.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001368735.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001368735.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -331,7 +331,7 @@ strict13,L. rhamnosus,GCF_001590655.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001590655.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001590655.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001590655.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001590655.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001590655.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001590655.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001590655.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001590655.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -344,7 +344,7 @@ strict13,L. rhamnosus,GCF_001645615.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001645615.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001645615.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001645615.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001645615.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001645615.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001645615.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001645615.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001645615.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -357,7 +357,7 @@ strict13,L. rhamnosus,GCF_001656535.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001656535.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001656535.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001656535.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001656535.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001656535.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001656535.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001656535.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001656535.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -370,7 +370,7 @@ strict13,L. rhamnosus,GCF_001656545.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_001656545.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_001656545.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_001656545.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_001656545.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_001656545.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_001656545.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_001656545.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_001656545.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -383,7 +383,7 @@ strict13,L. rhamnosus,GCF_900636965.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. rhamnosus,GCF_900636965.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,GCF_900636965.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,GCF_900636965.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,GCF_900636965.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,GCF_900636965.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,GCF_900636965.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,GCF_900636965.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,GCF_900636965.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -396,7 +396,7 @@ strict13,L. rhamnosus,Vahe,True,Fur,0.0,fur=0,annotation_sequence_concordant,"St
 strict13,L. rhamnosus,Vahe,True,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. rhamnosus,Vahe,True,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. rhamnosus,Vahe,True,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. rhamnosus,Vahe,True,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. rhamnosus,Vahe,True,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. rhamnosus,Vahe,True,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. rhamnosus,Vahe,True,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. rhamnosus,Vahe,True,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -409,7 +409,7 @@ strict13,L. delbrueckii,GCF_000056065.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_000056065.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_000056065.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_000056065.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_000056065.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_000056065.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_000056065.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_000056065.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_000056065.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -422,7 +422,7 @@ strict13,L. delbrueckii,GCF_002847905.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_002847905.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_002847905.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_002847905.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_002847905.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_002847905.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_002847905.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_002847905.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_002847905.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -435,7 +435,7 @@ strict13,L. delbrueckii,GCF_003545935.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_003545935.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_003545935.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_003545935.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_003545935.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_003545935.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_003545935.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_003545935.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_003545935.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -448,7 +448,7 @@ strict13,L. delbrueckii,GCF_004211505.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_004211505.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_004211505.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_004211505.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_004211505.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_004211505.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_004211505.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_004211505.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_004211505.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -461,7 +461,7 @@ strict13,L. delbrueckii,GCF_004211735.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_004211735.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_004211735.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_004211735.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_004211735.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_004211735.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_004211735.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_004211735.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_004211735.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -474,7 +474,7 @@ strict13,L. delbrueckii,GCF_009362855.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_009362855.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_009362855.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_009362855.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_009362855.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_009362855.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_009362855.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_009362855.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_009362855.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -487,7 +487,7 @@ strict13,L. delbrueckii,GCF_009734125.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_009734125.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_009734125.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_009734125.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_009734125.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_009734125.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_009734125.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_009734125.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_009734125.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -500,7 +500,7 @@ strict13,L. delbrueckii,GCF_014830125.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_014830125.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_014830125.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_014830125.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_014830125.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_014830125.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_014830125.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_014830125.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_014830125.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -513,7 +513,7 @@ strict13,L. delbrueckii,GCF_015377785.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_015377785.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_015377785.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_015377785.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_015377785.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_015377785.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_015377785.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_015377785.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_015377785.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -526,7 +526,7 @@ strict13,L. delbrueckii,GCF_019583415.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_019583415.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_019583415.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_019583415.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_019583415.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_019583415.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_019583415.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_019583415.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_019583415.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -539,7 +539,7 @@ strict13,L. delbrueckii,GCF_021600185.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600185.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600185.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600185.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600185.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600185.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600185.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600185.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600185.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -552,7 +552,7 @@ strict13,L. delbrueckii,GCF_021600205.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600205.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600205.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600205.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600205.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600205.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600205.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600205.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600205.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -565,7 +565,7 @@ strict13,L. delbrueckii,GCF_021600245.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600245.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600245.1,False,Spx,0.0,spx=0,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600245.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600245.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600245.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600245.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600245.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600245.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -578,7 +578,7 @@ strict13,L. delbrueckii,GCF_021600265.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600265.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600265.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600265.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600265.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600265.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600265.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600265.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600265.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -591,7 +591,7 @@ strict13,L. delbrueckii,GCF_021600345.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600345.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600345.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600345.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600345.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600345.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600345.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600345.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600345.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -604,7 +604,7 @@ strict13,L. delbrueckii,GCF_021600365.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600365.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600365.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600365.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600365.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600365.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600365.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600365.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600365.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -617,7 +617,7 @@ strict13,L. delbrueckii,GCF_021600385.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600385.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600385.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600385.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600385.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600385.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600385.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600385.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600385.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -630,7 +630,7 @@ strict13,L. delbrueckii,GCF_021600405.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600405.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600405.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600405.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600405.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600405.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600405.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600405.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600405.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -643,7 +643,7 @@ strict13,L. delbrueckii,GCF_021600425.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600425.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600425.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600425.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600425.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600425.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600425.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600425.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600425.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -656,7 +656,7 @@ strict13,L. delbrueckii,GCF_021600445.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600445.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600445.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600445.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600445.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600445.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600445.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600445.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600445.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -669,7 +669,7 @@ strict13,L. delbrueckii,GCF_021600465.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600465.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600465.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600465.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600465.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600465.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600465.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600465.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600465.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -682,7 +682,7 @@ strict13,L. delbrueckii,GCF_021600485.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600485.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600485.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600485.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600485.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600485.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600485.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600485.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600485.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -695,7 +695,7 @@ strict13,L. delbrueckii,GCF_021600505.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600505.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600505.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600505.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600505.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600505.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600505.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600505.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600505.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -708,7 +708,7 @@ strict13,L. delbrueckii,GCF_021600525.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600525.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600525.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600525.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600525.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600525.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600525.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600525.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600525.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -721,7 +721,7 @@ strict13,L. delbrueckii,GCF_021600545.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600545.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600545.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600545.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600545.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600545.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600545.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600545.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600545.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -734,7 +734,7 @@ strict13,L. delbrueckii,GCF_021600565.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600565.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600565.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600565.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600565.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600565.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600565.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600565.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600565.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -747,7 +747,7 @@ strict13,L. delbrueckii,GCF_021600585.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600585.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600585.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600585.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600585.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600585.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600585.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600585.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600585.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -760,7 +760,7 @@ strict13,L. delbrueckii,GCF_021600605.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600605.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600605.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600605.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600605.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600605.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600605.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600605.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600605.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -773,7 +773,7 @@ strict13,L. delbrueckii,GCF_021600625.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600625.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600625.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600625.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600625.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600625.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600625.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600625.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600625.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -786,7 +786,7 @@ strict13,L. delbrueckii,GCF_021600645.1,False,Fur,0.0,fur=0,annotation_sequence_
 strict13,L. delbrueckii,GCF_021600645.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,GCF_021600645.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,GCF_021600645.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,GCF_021600645.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,GCF_021600645.1,False,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,GCF_021600645.1,False,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,GCF_021600645.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,GCF_021600645.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -799,7 +799,7 @@ strict13,L. delbrueckii,IAHAHI,True,Fur,0.0,fur=0,annotation_sequence_concordant
 strict13,L. delbrueckii,IAHAHI,True,Rex,,rex=NE,unresolved_component_evidence,NADH/NAD+ redox regulator
 strict13,L. delbrueckii,IAHAHI,True,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. delbrueckii,IAHAHI,True,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. delbrueckii,IAHAHI,True,Nox,0.0,noxE=0,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. delbrueckii,IAHAHI,True,Nox,0.0,noxE=0,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. delbrueckii,IAHAHI,True,Glutathione_system,0.0,gshF=0;gshA=0;gshB=0,contains_annotation_only,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. delbrueckii,IAHAHI,True,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. delbrueckii,IAHAHI,True,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -812,7 +812,7 @@ strict13,L. plantarum,GCF_000687495.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_000687495.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_000687495.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_000687495.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_000687495.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_000687495.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_000687495.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_000687495.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_000687495.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -825,7 +825,7 @@ strict13,L. plantarum,GCF_000731855.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_000731855.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_000731855.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_000731855.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_000731855.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_000731855.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_000731855.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_000731855.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_000731855.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -838,7 +838,7 @@ strict13,L. plantarum,GCF_000743895.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_000743895.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_000743895.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_000743895.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_000743895.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_000743895.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_000743895.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_000743895.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_000743895.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -851,7 +851,7 @@ strict13,L. plantarum,GCF_000764285.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_000764285.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_000764285.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_000764285.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_000764285.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_000764285.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_000764285.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_000764285.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_000764285.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -864,7 +864,7 @@ strict13,L. plantarum,GCF_000931425.2,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_000931425.2,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_000931425.2,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_000931425.2,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_000931425.2,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_000931425.2,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_000931425.2,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_000931425.2,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_000931425.2,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -877,7 +877,7 @@ strict13,L. plantarum,GCF_000956195.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_000956195.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_000956195.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_000956195.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_000956195.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_000956195.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_000956195.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_000956195.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_000956195.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -890,7 +890,7 @@ strict13,L. plantarum,GCF_000966475.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_000966475.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_000966475.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_000966475.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_000966475.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_000966475.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_000966475.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_000966475.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_000966475.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -903,7 +903,7 @@ strict13,L. plantarum,GCF_001005695.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001005695.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001005695.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001005695.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001005695.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001005695.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001005695.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001005695.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001005695.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -916,7 +916,7 @@ strict13,L. plantarum,GCF_001005805.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001005805.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001005805.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001005805.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001005805.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001005805.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001005805.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001005805.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001005805.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -929,7 +929,7 @@ strict13,L. plantarum,GCF_001010175.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001010175.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001010175.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001010175.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001010175.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001010175.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001010175.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001010175.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001010175.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -942,7 +942,7 @@ strict13,L. plantarum,GCF_001267905.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001267905.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001267905.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001267905.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001267905.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001267905.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001267905.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001267905.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001267905.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -955,7 +955,7 @@ strict13,L. plantarum,GCF_001278015.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001278015.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001278015.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001278015.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001278015.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001278015.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001278015.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001278015.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001278015.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -968,7 +968,7 @@ strict13,L. plantarum,GCF_001296095.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001296095.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001296095.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001296095.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001296095.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001296095.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001296095.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001296095.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001296095.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -981,7 +981,7 @@ strict13,L. plantarum,GCF_001302645.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001302645.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001302645.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001302645.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001302645.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001302645.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001302645.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001302645.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001302645.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -994,7 +994,7 @@ strict13,L. plantarum,GCF_001308305.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001308305.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001308305.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001308305.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001308305.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001308305.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001308305.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001308305.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001308305.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1007,7 +1007,7 @@ strict13,L. plantarum,GCF_001331925.2,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001331925.2,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001331925.2,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001331925.2,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001331925.2,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001331925.2,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001331925.2,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001331925.2,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001331925.2,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1020,7 +1020,7 @@ strict13,L. plantarum,GCF_001368775.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001368775.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001368775.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001368775.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001368775.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001368775.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001368775.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001368775.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001368775.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1033,7 +1033,7 @@ strict13,L. plantarum,GCF_001436855.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001436855.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001436855.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001436855.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001436855.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001436855.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001436855.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001436855.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001436855.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1046,7 +1046,7 @@ strict13,L. plantarum,GCF_001444495.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001444495.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001444495.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001444495.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001444495.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001444495.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001444495.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001444495.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001444495.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1059,7 +1059,7 @@ strict13,L. plantarum,GCF_001484005.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001484005.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001484005.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001484005.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001484005.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001484005.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001484005.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001484005.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001484005.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1072,7 +1072,7 @@ strict13,L. plantarum,GCF_001540925.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001540925.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001540925.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001540925.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001540925.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001540925.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001540925.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001540925.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001540925.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1085,7 +1085,7 @@ strict13,L. plantarum,GCF_001540965.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001540965.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001540965.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001540965.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001540965.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001540965.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001540965.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001540965.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001540965.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1098,7 +1098,7 @@ strict13,L. plantarum,GCF_001581895.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001581895.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001581895.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001581895.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001581895.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001581895.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001581895.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001581895.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001581895.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1111,7 +1111,7 @@ strict13,L. plantarum,GCF_001595615.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001595615.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001595615.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001595615.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001595615.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001595615.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001595615.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001595615.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001595615.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1124,7 +1124,7 @@ strict13,L. plantarum,GCF_001596095.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001596095.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001596095.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001596095.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001596095.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001596095.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001596095.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001596095.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001596095.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1137,7 +1137,7 @@ strict13,L. plantarum,GCF_001596195.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001596195.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001596195.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001596195.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001596195.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001596195.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001596195.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001596195.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001596195.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1150,7 +1150,7 @@ strict13,L. plantarum,GCF_001597605.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001597605.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001597605.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001597605.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001597605.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001597605.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001597605.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001597605.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001597605.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1163,7 +1163,7 @@ strict13,L. plantarum,GCF_001617525.2,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001617525.2,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001617525.2,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001617525.2,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001617525.2,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001617525.2,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001617525.2,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001617525.2,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001617525.2,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1176,7 +1176,7 @@ strict13,L. plantarum,GCF_001619265.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_001619265.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_001619265.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_001619265.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_001619265.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_001619265.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_001619265.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_001619265.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_001619265.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1189,7 +1189,7 @@ strict13,L. plantarum,GCF_009913655.1,False,Fur,0.0,fur=0,annotation_sequence_co
 strict13,L. plantarum,GCF_009913655.1,False,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,GCF_009913655.1,False,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,GCF_009913655.1,False,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,GCF_009913655.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,GCF_009913655.1,False,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,GCF_009913655.1,False,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,GCF_009913655.1,False,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,GCF_009913655.1,False,RecA,1.0,recA=1,annotation_sequence_concordant,RecA
@@ -1202,7 +1202,7 @@ strict13,L. plantarum,ZPZ,True,Fur,0.0,fur=0,annotation_sequence_concordant,"Str
 strict13,L. plantarum,ZPZ,True,Rex,1.0,rex=1,annotation_sequence_concordant,NADH/NAD+ redox regulator
 strict13,L. plantarum,ZPZ,True,Spx,1.0,spx=1,annotation_sequence_concordant,Spx; competitive sequence call remains provisional
 strict13,L. plantarum,ZPZ,True,SOD,0.0,sod=0,annotation_sequence_concordant,Canonical Mn/Fe superoxide dismutase
-strict13,L. plantarum,ZPZ,True,Nox,1.0,noxE=1,annotation_sequence_concordant,Water-forming NADH oxidase; generic ndh excluded
+strict13,L. plantarum,ZPZ,True,Nox,1.0,noxE=1,annotation_sequence_concordant,NADH oxidase (water- and peroxide-forming types not distinguished); generic ndh excluded
 strict13,L. plantarum,ZPZ,True,Glutathione_system,1.0,gshF/gshAB=1;gshA=0;gshB=0,sequence_supported_reviewed_reference,Glutathione biosynthesis markers: gshF or gshAB OR (gshA AND gshB)
 strict13,L. plantarum,ZPZ,True,Thioredoxin_system,1.0,trxA=1;trxB=1,contains_annotation_only,trxA AND trxB
 strict13,L. plantarum,ZPZ,True,RecA,1.0,recA=1,annotation_sequence_concordant,RecA

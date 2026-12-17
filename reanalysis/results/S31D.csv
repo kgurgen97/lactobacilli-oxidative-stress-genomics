@@ -1,0 +1,11 @@
+species,reviewed_query,accession,is_focal,pyrodigal_protein,protein_query_coverage,full_length_locus_nt,aligned_nt_of_full_length_locus,frame_shifting_indels,premature_stops,first_stop_codon,contig_length,verdict
+L. delbrueckii,MtsA_Lla,GCF_021600505.1,False,GCF_021600505.1|NZ_BNHZ01000001.1|3619-4500|-1,0.62,882,1-882,0,0,,105184,"intact locus, gene start called differently"
+L. delbrueckii,uvrC,GCF_021600585.1,False,GCF_021600585.1|NZ_BNHV01000032.1|10-984|1,0.52,1830,820-1830,0,1,328.0,16873,locus incomplete at contig end
+L. plantarum,katA,GCF_000764285.1,False,GCF_000764285.1|NZ_KN234831.1|383933-384811|-1,0.602,1455,1-1455,0,1,293.0,3257132,premature stop codon
+L. plantarum,katA,GCF_001368775.1,False,GCF_001368775.1|NZ_CBZW010000031.1|15371-16507|1,0.766,1455,1-1455,0,1,105.0,34570,premature stop codon
+L. plantarum,katA,GCF_001484005.1,False,GCF_001484005.1|NZ_CP012122.1|3146667-3147545|1,0.602,1455,1-1455,0,1,293.0,3261418,premature stop codon
+L. plantarum,katA,GCF_001617525.2,False,GCF_001617525.2|NZ_CP015126.1|3142046-3142924|1,0.602,1455,1-1455,0,1,293.0,3254946,premature stop codon
+L. plantarum,katA,GCF_001619265.1,False,GCF_001619265.1|NZ_LQHC01000014.1|23661-24539|-1,0.602,1455,1-1455,0,1,293.0,144371,premature stop codon
+L. rhamnosus,trxB,GCF_001044415.1,False,GCF_001044415.1|NZ_LFNB01000008.1|35141-35605|-1,0.484,948,1-948,1,10,142.0,111203,frameshift
+L. rhamnosus,uvrC,GCF_001044415.1,False,GCF_001044415.1|NZ_LFNB01000001.1|186276-187274|-1,0.534,1809,1-1809,1,23,270.0,301134,frameshift
+L. rhamnosus,uvrC,GCF_001064785.1,False,GCF_001064785.1|NZ_JVIZ01000169.1|8-1006|1,0.534,1809,804-1809,0,0,,1283,locus incomplete at contig end
