@@ -19,3 +19,4 @@ biopython (reanalysis),1.85
 numpy (codon models),2.0.2
 scipy (codon models),1.13.1
 UniProtKB/Swiss-Prot,release current on 17 December 2026
+HyPhy (RELAX and SLAC),2.5.104

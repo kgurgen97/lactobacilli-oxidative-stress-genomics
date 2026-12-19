@@ -6,7 +6,7 @@ on recombination, on subspecies structure or on the choice of genes, and they
 repeat the panel screen with reviewed UniProtKB/Swiss-Prot queries. Their output
 is Supplementary Tables S29 to S36 and Figure 6 of the article.
 
-The scripts do not need Prokka, Panaroo or any other command-line tool. Genes
+Apart from HyPhy for RELAX, the scripts do not need Prokka, Panaroo or any other command-line tool. Genes
 are called again with Pyrodigal so that the whole reanalysis runs from the
 assemblies in Python.
 
@@ -53,10 +53,25 @@ Run each script from the repository root, for example `python reanalysis/an/orth
 | 12 | `subsp.py` | ω within the subsp. *lactis* group (Table S35) |
 | 13 | `decay.py`, `extra_tables.py` | truncation of conserved genes (Tables S35, S36) |
 | 14 | `fig_robust.py figures` | Figure 6 |
+| 15 | `relax_prep.py`, `relax_bg_prep.py` | joint alignments of the three species and labelled trees for RELAX (ten repair genes, 50 background genes); between-species dS |
+| 16 | `run_relax.sh`, `relax_summary.py` | RELAX tests (Tables S30F, S30G) |
+| 17 | `hyphy_check_prep.py`, `run_slac.sh`, `hyphy_check_summary.py` | global MG94xREV ω in HyPhy against the GY94 fits (Table S30H) |
+
+Steps 16 and 17 call HyPhy. `run_relax.sh` and `run_slac.sh` take the path of the
+`hyphy` binary first and are run inside the folder that holds the alignments, for example
+
+```
+(cd reanalysis/an/relax && ../run_relax.sh hyphy recN internal)
+(cd reanalysis/an/relax_bg && ../run_relax.sh hyphy core0002 internal)
+(cd reanalysis/an/hyphy_check && ../run_slac.sh hyphy recN.del)
+python reanalysis/an/relax_summary.py an/relax an/relax/relax_repair.csv
+```
+
+Repair genes are run with the labellings `internal` and `all`, background genes with `internal`.
 
 Requirements: Python 3.9 or later, pyrodigal 3.7.1, pyhmmer 0.12.3,
 pyfamsa 0.7.0, Biopython 1.85, NumPy 2.0.2, SciPy 1.13.1, pandas and
-matplotlib. Steps 4, 7 and 8 use ten processes; the whole set takes about an
+matplotlib; steps 16 and 17 need HyPhy 2.5 (we used 2.5.104 from Bioconda). Steps 4, 7 and 8 use ten processes; the whole set takes about an
 hour on a laptop.
 
 ## Main results
@@ -76,6 +91,13 @@ hour on a laptop.
 - On simulated alignments with the real trees, the codon model shows no systematic
   bias (median estimated/true ω 0.91 to 1.00). The terminal/internal test is
   somewhat liberal on the short *L. plantarum* branches (4 of 30 significant at 5%).
+- Synonymous sites are saturated between the three genera, so RELAX was run on
+  branches within species only. *L. delbrueckii* branches showed relaxed selection
+  (K < 1) in 9 of 10 repair genes on internal branches (5 significant after Holm
+  correction) and in 40 of 49 background genes (10 significant after correction),
+  with no difference between the two sets.
+- HyPhy (MG94xREV) and the GY94 implementation give closely matching ω
+  (Spearman rho 0.96) and the same species comparisons.
 - Conserved genes are truncated about three times as often in *L. delbrueckii*
   reference genomes (median 1.1%, against 0.3% and 0.4%).
 
